@@ -5,25 +5,24 @@
 }:
 
 buildHomeAssistantComponent rec {
-  owner = "gambled23";
-  domain = "hass_cozylife_local_pull";
-  version = "0.3.0";
+  owner = "yangqian";
+  domain = "cozylife";
+  version = "1.0.2";
 
   src = fetchFromGitHub {
-    owner = "gambled23";
-    repo = "hass_cozylife_local_pull";
+    owner = "yangqian";
+    repo = "hass-cozylife";
     tag = "v${version}";
-    hash = "sha256-g/I1lUl5lw86/97d6gMNLx4nVrZDCVexfay1JP7TOzA=";
+    hash = "sha256-iw5KkjfAswmpbNtFDjQEpWfuAB1K0l6vWfXlrQrt1mE=";
   };
 
   meta = {
-    changelog = "https://github.com/gambled23/hass_cozylife_local_pull/releases/tag/${src.tag}";
-    homepage = "https://github.com/gambled23/hass_cozylife_local_pull";
-    description = "Volvo Cars Home Assistant integration";
+    changelog = "https://github.com/yangqian/hass-cozylife/releases/tag/${src.tag}";
+    homepage = "https://github.com/yangqian/hass-cozylife";
+    description = "Home Assistant custom integration for controlling CozyLife smart lights and switches over the local network";
     maintainers = with lib.maintainers; [
-      matteopacini
-      seberm
+      gambled23
     ];
-    license = lib.licenses.gpl3Only;
+    license = lib.licenses.mit;
   };
 }
