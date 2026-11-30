@@ -49,6 +49,7 @@
         (callPackage ../../../../pkgs/cozylife/package.nix {})
         home-assistant-custom-components.dreo
         home-assistant-custom-components.scheduler
+        home-assistant-custom-components.uix
       ];
 
       customLovelaceModules = with pkgs; [
@@ -56,7 +57,6 @@
         home-assistant-custom-lovelace-modules.auto-entities
         home-assistant-custom-lovelace-modules.button-card
         home-assistant-custom-lovelace-modules.bubble-card
-        home-assistant-custom-lovelace-modules.card-mod
         home-assistant-custom-lovelace-modules.mushroom
         home-assistant-custom-lovelace-modules.navbar-card
         home-assistant-custom-lovelace-modules.material-you-utilities
