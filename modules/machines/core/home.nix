@@ -11,7 +11,6 @@
       self.homeModules.starship
       self.homeModules.stylix
       self.homeModules.themeOptions
-      self.homeModules.yazi
       self.homeModules.zoxide
       self.homeModules.zsh
     ];

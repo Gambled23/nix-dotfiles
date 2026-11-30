@@ -5,6 +5,7 @@
       self.homeModules.mcpServers
       self.homeModules.kitty
       # self.homeModules.spotifyPlayer
+      self.homeModules.yazi
       self.homeModules.vicinae
       self.homeModules.nixcord
       self.homeModules.mangowmHome
