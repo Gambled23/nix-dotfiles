@@ -7,7 +7,7 @@
       self.nixosModules.machineDesktop
       self.nixosModules.myHomeManager
       self.nixosModules.bootGrub
-      # self.nixosModules.glances
+      self.nixosModules.glances
       self.nixosModules.steam
       self.nixosModules.sls-steam
       # self.nixosModules.nix-crab

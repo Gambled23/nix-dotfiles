@@ -26,7 +26,6 @@
         "backup"
         "bluetooth"
         "cast"
-        "fitbit"
         "glances"
         "google_translate"
         "history"
