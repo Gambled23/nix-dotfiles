@@ -59,6 +59,9 @@
         quickCapture.enable = true;
         dankRssWidget.enable = true;
         stickyNotes.enable = true;
+        audioFx.enable = true;
+        githubHeatmapPlus.enable = true;
+        githubNotifier.enable = true;
       };
     };
 

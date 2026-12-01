@@ -1115,6 +1115,14 @@
           id = "focusedWindow";
           overflowMode = "section";
         }
+        {
+          id = "hiddenBar";
+          enabled = true;
+        }
+        {
+          enabled = true;
+          id = "systemMonitorPlus";
+        }
       ];
       maximizeWidgetIcons = false;
       maximizeWidgetText = false;
@@ -1126,8 +1134,16 @@
       position = 0;
       rightWidgets = [
         {
+          id = "githubHeatmapPlus";
           enabled = true;
-          id = "systemMonitorPlus";
+        }
+        {
+          id = "githubInbox";
+          enabled = true;
+        }
+        {
+          id = "githubNotifier";
+          enabled = true;
         }
         {
           enabled = true;
@@ -1164,22 +1180,6 @@
           id = "volumeMixer";
         }
         {
-          enabled = true;
-          id = "controlCenterButton";
-          showAudioIcon = true;
-          showAudioPercent = true;
-          showBatteryIcon = false;
-          showBluetoothIcon = true;
-          showBrightnessIcon = false;
-          showBrightnessPercent = false;
-          showMicIcon = false;
-          showMicPercent = false;
-          showNetworkIcon = true;
-          showPrinterIcon = false;
-          showScreenSharingIcon = true;
-          showVpnIcon = true;
-          showDoNotDisturbIcon = true;
-          showIdleInhibitorIcon = true;
           controlCenterGroupOrder = [
             "audio"
             "bluetooth"
@@ -1193,6 +1193,22 @@
             "idleInhibitor"
             "doNotDisturb"
           ];
+          enabled = true;
+          id = "controlCenterButton";
+          showAudioIcon = true;
+          showAudioPercent = true;
+          showBatteryIcon = false;
+          showBluetoothIcon = true;
+          showBrightnessIcon = false;
+          showBrightnessPercent = false;
+          showDoNotDisturbIcon = true;
+          showIdleInhibitorIcon = true;
+          showMicIcon = false;
+          showMicPercent = false;
+          showNetworkIcon = true;
+          showPrinterIcon = false;
+          showScreenSharingIcon = true;
+          showVpnIcon = true;
         }
       ];
       screenPreferences = [

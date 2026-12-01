@@ -20,6 +20,7 @@
       self.homeModules.sls-steam
       # self.homeModules.nix-crab
       self.homeModules.spicetify
+      self.homeModules.qbittorrent
     ];
 
     home.packages = with pkgs; [
@@ -38,7 +39,6 @@
       polychromatic
       headsetcontrol
       guitarix
-      # qbittorrent
       # obs-studio
     ];
 
