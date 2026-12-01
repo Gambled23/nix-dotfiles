@@ -13,6 +13,7 @@
       # self.nixosModules.nix-crab
       self.nixosModules.sunshine
       self.nixosModules.wakeonlan
+      self.nixosModules.qbittorrent
       self.nixosModules.pc-gambledModule
     ];
   };
