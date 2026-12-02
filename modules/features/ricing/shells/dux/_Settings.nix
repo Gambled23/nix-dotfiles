@@ -1116,8 +1116,8 @@
           overflowMode = "section";
         }
         {
-          id = "hiddenBar";
           enabled = true;
+          id = "hiddenBar";
         }
         {
           enabled = true;
@@ -1134,16 +1134,16 @@
       position = 0;
       rightWidgets = [
         {
+          enabled = true;
           id = "githubHeatmapPlus";
-          enabled = true;
         }
         {
+          enabled = true;
           id = "githubInbox";
-          enabled = true;
         }
         {
-          id = "githubNotifier";
           enabled = true;
+          id = "githubNotifier";
         }
         {
           enabled = true;
