@@ -2107,11 +2107,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796190285,
-        "narHash": "sha256-5JeBkQA5feReA7+CJjVHEuOwcV93HEwtgEqy712WSP8=",
+        "lastModified": 1796239506,
+        "narHash": "sha256-SdSUxybPpN9yuXLGqTEXb2Lt6qrP7zK3Z/M+um//zOM=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "67acf3a21c4cd882883091d2cd7bf03aa9647fd8",
+        "rev": "8ac57b99fbada973dea94a86c1bed4f0737b8ea0",
         "type": "github"
       },
       "original": {
@@ -5482,11 +5482,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796219410,
-        "narHash": "sha256-LN8Kfj4pE3GEi+7C2T863/t/F+x/0eT5kwIbkTTwcHo=",
+        "lastModified": 1796230872,
+        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f50c9da029f0f2329fafc4425ee50d6c91d3165a",
+        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
         "type": "github"
       },
       "original": {
@@ -7587,11 +7587,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796225451,
-        "narHash": "sha256-/gkwFDb0lyWAW/p2Yh0bYnw9C/U0EqtPlBMaW/94T+Y=",
+        "lastModified": 1796247469,
+        "narHash": "sha256-vqGc3EcIhG00UxkG7bnHwC8ME2b3ciQBoxIj/92txac=",
         "owner": "MetrolistGroup",
         "repo": "Metrolist",
-        "rev": "05d311426799fd6014c449f343bb7f245879411e",
+        "rev": "8341c50f6711f9f6f7ce3cc483f1569ff7fb5b30",
         "type": "github"
       },
       "original": {
@@ -12061,11 +12061,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796226574,
-        "narHash": "sha256-1j4bMXF2g73xNEuDBqlrXZFGGBy0Mt7bSRkRlvh59mo=",
+        "lastModified": 1796252250,
+        "narHash": "sha256-hOYfEO7q9nua0bcX24s6srsTQdlyVwBgBW6gW4lPJd0=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "22fc98e47b6816680d852c55f7ebca617d25e8d0",
+        "rev": "f915311e333fd9454ef46482ca86e51503eb0482",
         "type": "github"
       },
       "original": {
@@ -12336,11 +12336,11 @@
         "nixpkgs": "nixpkgs_80"
       },
       "locked": {
-        "lastModified": 1796151197,
-        "narHash": "sha256-kjYkw1SZ73ptXPO+kbPkuxM4OfODvm9jBu6xYmOErVg=",
+        "lastModified": 1796251508,
+        "narHash": "sha256-yw0am8FzZADZIeng2YbZjTMTGRlWPS9VujbDQBsHEFw=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "08c4d509483e66b83da15a3db511307bb5b8ffad",
+        "rev": "58c4cb1ccd21eb2b6a45be148c2b2eb01cdb9918",
         "type": "github"
       },
       "original": {
@@ -14027,11 +14027,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794605168,
-        "narHash": "sha256-CZbUyU5MhQLSkaQuNuUPnYO92n9De7TPzdatdu/b1iw=",
+        "lastModified": 1796244068,
+        "narHash": "sha256-2N94yavj6+5TVdWC0xEOMK4YtWlv+id0MZJ64HpPUmw=",
         "owner": "AceSLS",
         "repo": "SLSsteam",
-        "rev": "db6314bce380d94c709c4b1b0c45591271a38e04",
+        "rev": "78f41c200d3d96fa3062a71e970bb104b2ccc08c",
         "type": "github"
       },
       "original": {
