@@ -1115,14 +1115,6 @@
           id = "focusedWindow";
           overflowMode = "section";
         }
-        {
-          enabled = true;
-          id = "hiddenBar";
-        }
-        {
-          enabled = true;
-          id = "systemMonitorPlus";
-        }
       ];
       maximizeWidgetIcons = false;
       maximizeWidgetText = false;

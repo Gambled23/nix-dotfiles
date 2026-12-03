@@ -7580,26 +7580,6 @@
         "type": "github"
       }
     },
-    "metrolist_3": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796247469,
-        "narHash": "sha256-vqGc3EcIhG00UxkG7bnHwC8ME2b3ciQBoxIj/92txac=",
-        "owner": "MetrolistGroup",
-        "repo": "Metrolist",
-        "rev": "8341c50f6711f9f6f7ce3cc483f1569ff7fb5b30",
-        "type": "github"
-      },
-      "original": {
-        "owner": "MetrolistGroup",
-        "repo": "Metrolist",
-        "type": "github"
-      }
-    },
     "millennium": {
       "inputs": {
         "abseil-src": "abseil-src",
@@ -13431,7 +13411,6 @@
         "iris": "iris_6",
         "jovian-nixos": "jovian-nixos_7",
         "mangowm": "mangowm_6",
-        "metrolist": "metrolist_3",
         "millennium": "millennium_12",
         "nix-crab": "nix-crab_6",
         "nix-flatpak": "nix-flatpak_13",
