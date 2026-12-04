@@ -1294,9 +1294,18 @@
       widgetType = "lainWidget";
     }
     {
-      config.displayPreferences = [
-        "all"
-      ];
+      config = {
+        displayPreferences = [
+          "all"
+        ];
+        showLyrics = false;
+        filterDuplicates = true;
+        preferredPlayer = "auto";
+        showVisualizer = true;
+        lyricAlignment = "center";
+        borderOpacity = 0;
+        cookieRotation = true;
+      };
       enabled = true;
       id = "dw_1794418999125_3nrzsnedr";
       name = "Material Player & Lyrics";
@@ -1318,18 +1327,6 @@
       id = "dw_1794948606276_1kz9o4hzj";
       name = "Persona 5 Calendar";
       widgetType = "persona5Calendar";
-    }
-    {
-      config.displayPreferences = [
-        {
-          model = "Unknown";
-          name = "eDP-1";
-        }
-      ];
-      enabled = true;
-      id = "dw_1795544530706_0kosih1at";
-      name = "Sticky Notes";
-      widgetType = "stickyNotes";
     }
     {
       config = {
