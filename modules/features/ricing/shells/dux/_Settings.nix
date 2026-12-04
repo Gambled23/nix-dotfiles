@@ -362,6 +362,7 @@
       id = "user";
       row = 0;
       w = 3.5;
+      background = true;
     }
     {
       col = 0;
@@ -393,7 +394,7 @@
       h = 1;
       id = "nightMode";
       row = 1;
-      small = true;
+      small = false;
       w = 1;
     }
     {
@@ -402,7 +403,7 @@
       h = 1;
       id = "darkMode";
       row = 1;
-      small = true;
+      small = false;
       w = 1;
     }
     {
@@ -708,12 +709,8 @@
     }
   ];
   dashOptions = {
-    battery = {
-      color = "theme";
-    };
-    calendar = {
-      weekends = true;
-    };
+    battery.color = "theme";
+    calendar.weekends = true;
     clock = {
       date = true;
       weight = 700;
@@ -722,91 +719,87 @@
       artStyle = "squircle";
       panelColumns = 5;
     };
-    wallpaper = {
-      layout = "carousel";
-    };
-    weather = {
-      widgets = [
-        {
-          city = false;
-          col = 2;
-          h = 2;
-          id = "conditions";
-          row = 0;
-          tone = "primary";
-          w = 2;
-        }
-        {
-          col = 1;
-          forecast = "chart";
-          h = 2;
-          id = "hourly";
-          row = 2;
-          w = 3;
-        }
-        {
-          col = 0;
-          graphics = true;
-          h = 2;
-          id = "uv";
-          row = 2;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 0;
-          graphics = true;
-          h = 2;
-          id = "precipitation";
-          row = 4;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 1;
-          h = 2;
-          id = "sun";
-          row = 0;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 2;
-          graphics = true;
-          h = 2;
-          id = "humidity";
-          row = 4;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 0;
-          h = 2;
-          id = "moon";
-          row = 0;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 1;
-          graphics = true;
-          h = 2;
-          id = "wind";
-          row = 4;
-          tone = "";
-          w = 1;
-        }
-        {
-          col = 3;
-          graphics = true;
-          h = 2;
-          id = "visibility";
-          row = 4;
-          tone = "";
-          w = 1;
-        }
-      ];
-    };
+    wallpaper.layout = "carousel";
+    weather.widgets = [
+      {
+        city = false;
+        col = 2;
+        h = 2;
+        id = "conditions";
+        row = 0;
+        tone = "primary";
+        w = 2;
+      }
+      {
+        col = 1;
+        forecast = "chart";
+        h = 2;
+        id = "hourly";
+        row = 2;
+        w = 3;
+      }
+      {
+        col = 0;
+        graphics = true;
+        h = 2;
+        id = "uv";
+        row = 2;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 0;
+        graphics = true;
+        h = 2;
+        id = "precipitation";
+        row = 4;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 1;
+        h = 2;
+        id = "sun";
+        row = 0;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 2;
+        graphics = true;
+        h = 2;
+        id = "humidity";
+        row = 4;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 0;
+        h = 2;
+        id = "moon";
+        row = 0;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 1;
+        graphics = true;
+        h = 2;
+        id = "wind";
+        row = 4;
+        tone = "";
+        w = 1;
+      }
+      {
+        col = 3;
+        graphics = true;
+        h = 2;
+        id = "visibility";
+        row = 4;
+        tone = "";
+        w = 1;
+      }
+    ];
     wellbeing = {
       panelColumns = 5;
       panelRows = 8;
@@ -817,9 +810,7 @@
   iconThemeDark = "System Default";
   iconThemePerMode = false;
   cursorSettings = {
-    dwl = {
-      cursorHideTimeout = 0;
-    };
+    dwl.cursorHideTimeout = 0;
     hyprland = {
       hideOnKeyPress = true;
       hideOnTouch = true;
@@ -944,11 +935,9 @@
   updaterUseCustomCommand = false;
   updaterCustomCommand = "";
   updaterTerminalAdditionalParams = "";
-  screenPreferences = {
-    wallpaper = [
-      "all"
-    ];
-  };
+  screenPreferences.wallpaper = [
+    "all"
+  ];
   showOnLastDisplay = {
   
   };
@@ -1100,20 +1089,19 @@
         }
         {
           enabled = true;
+          id = "separator";
+        }
+        {
+          enabled = true;
           id = "mangoWmLayoutManager";
         }
         {
           enabled = true;
-          id = "separator";
+          id = "hiddenBar";
         }
         {
-          background = false;
           enabled = true;
-          focusedWindowCompactMode = true;
-          focusedWindowShowIcon = true;
-          focusedWindowSize = 0;
-          id = "focusedWindow";
-          overflowMode = "section";
+          id = "systemMonitorPlus";
         }
       ];
       maximizeWidgetIcons = false;
@@ -1306,11 +1294,9 @@
       widgetType = "lainWidget";
     }
     {
-      config = {
-        displayPreferences = [
-          "all"
-        ];
-      };
+      config.displayPreferences = [
+        "all"
+      ];
       enabled = true;
       id = "dw_1794418999125_3nrzsnedr";
       name = "Material Player & Lyrics";
@@ -1334,14 +1320,12 @@
       widgetType = "persona5Calendar";
     }
     {
-      config = {
-        displayPreferences = [
-          {
-            model = "Unknown";
-            name = "eDP-1";
-          }
-        ];
-      };
+      config.displayPreferences = [
+        {
+          model = "Unknown";
+          name = "eDP-1";
+        }
+      ];
       enabled = true;
       id = "dw_1795544530706_0kosih1at";
       name = "Sticky Notes";
@@ -1393,18 +1377,10 @@
   
   ];
   builtInPluginSettings = {
-    dms_clipboard_search = {
-      trigger = "cb";
-    };
-    dms_power = {
-      trigger = "pw";
-    };
-    dms_qr_generator = {
-      trigger = "qrg";
-    };
-    dms_settings_search = {
-      trigger = "?";
-    };
+    dms_clipboard_search.trigger = "cb";
+    dms_power.trigger = "pw";
+    dms_qr_generator.trigger = "qrg";
+    dms_settings_search.trigger = "?";
   };
   clipboardClickToPaste = false;
   clipboardEnterToPaste = false;

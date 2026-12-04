@@ -62,6 +62,7 @@
         audioFx.enable = true;
         githubHeatmapPlus.enable = true;
         githubNotifier.enable = true;
+        screenshotPlus.enable = true;
       };
     };
 
