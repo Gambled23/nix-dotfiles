@@ -356,13 +356,13 @@
   controlCenterColumns = 12;
   controlCenterWidgets = [
     {
+      background = true;
       col = 8.5;
       enabled = true;
       h = 1;
       id = "user";
       row = 0;
       w = 3.5;
-      background = true;
     }
     {
       col = 0;
@@ -1295,16 +1295,16 @@
     }
     {
       config = {
+        borderOpacity = 0;
+        cookieRotation = true;
         displayPreferences = [
           "all"
         ];
-        showLyrics = false;
         filterDuplicates = true;
-        preferredPlayer = "auto";
-        showVisualizer = true;
         lyricAlignment = "center";
-        borderOpacity = 0;
-        cookieRotation = true;
+        preferredPlayer = "auto";
+        showLyrics = false;
+        showVisualizer = true;
       };
       enabled = true;
       id = "dw_1794418999125_3nrzsnedr";
