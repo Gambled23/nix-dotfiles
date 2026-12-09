@@ -65,7 +65,7 @@ in
     programs.steam = {
       enable = true;
 
-      package = pkgs.millennium-steam.override {
+      package = pkgs.steamWithMillennium.override {
         extraEnv = {
           OBS_VKCAPTURE = true;
           LD_AUDIT = "${inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam}/SLSsteam.so";
@@ -73,10 +73,6 @@ in
         };
       };
     };
-
-    nixpkgs.overlays = [
-      inputs.millennium.overlays.default
-    ];
 
     services.flatpak.enable = lib.mkDefault true;
   };
