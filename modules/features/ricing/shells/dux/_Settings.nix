@@ -389,7 +389,7 @@
       w = 3;
     }
     {
-      col = 11;
+      col = 10;
       enabled = true;
       h = 1;
       id = "nightMode";
@@ -398,7 +398,7 @@
       w = 1;
     }
     {
-      col = 10;
+      col = 11;
       enabled = true;
       h = 1;
       id = "darkMode";
