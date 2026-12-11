@@ -707,6 +707,16 @@
       row = 6;
       w = 1;
     }
+    {
+      id = "plugin_wellbeingInsights";
+      w = 2;
+      h = 1;
+    }
+    {
+      id = "plugin_aiOverviewControl";
+      w = 2;
+      h = 1;
+    }
   ];
   dashOptions = {
     battery.color = "theme";
@@ -990,7 +1000,6 @@
       hoverPopouts = true;
       id = "default";
       innerPadding = 2;
-      island = true;
       islandCompactThickness = 38;
       islandDashTabs = true;
       islandFloating = false;
@@ -1208,6 +1217,271 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
+      island = true;
+      islandPalette = "default";
+      islandHighContrast = false;
+    }
+    {
+      attachToScreenEdge = false;
+      autoHide = false;
+      autoHideDelay = 250;
+      barInsetPadding = (-1);
+      borderColor = "surfaceText";
+      borderEnabled = false;
+      borderOpacity = 1;
+      borderThickness = 1;
+      bottomGap = 0;
+      centerWidgets = [
+        {
+          audioScrollMode = "volume";
+          enabled = true;
+          id = "music";
+          mediaAdaptiveWidthEnabled = true;
+          mediaShowCoverArt = true;
+          mediaShowLyrics = false;
+          mediaSize = 1;
+          mediaSmoothLyrics = false;
+          mediaStyle = "controls";
+        }
+        {
+          enabled = true;
+          id = "privacyIndicator";
+        }
+      ];
+      clickThrough = false;
+      dot = true;
+      enabled = false;
+      followInterfaceStyle = false;
+      fontScale = 1;
+      gothCornerRadiusOverride = false;
+      gothCornerRadiusValue = 64;
+      gothCornersEnabled = true;
+      hideOnLastDisplay = false;
+      hoverPopouts = true;
+      id = "dot1796921170180";
+      innerPadding = 2;
+      islandCompactThickness = 38;
+      islandDashTabs = true;
+      islandFloating = false;
+      islandHomeClockDisplay = "both";
+      islandHomeCompactTight = true;
+      islandHomeLayout = [
+        {
+          enabled = true;
+          id = "volume";
+        }
+        {
+          enabled = true;
+          id = "clock";
+        }
+        {
+          enabled = true;
+          id = "privacy";
+        }
+        {
+          enabled = true;
+          id = "notifications";
+        }
+        {
+          enabled = false;
+          id = "media";
+        }
+        {
+          enabled = false;
+          id = "workspaces";
+        }
+        {
+          enabled = false;
+          id = "status";
+        }
+        {
+          enabled = true;
+          id = "weather";
+        }
+        {
+          enabled = false;
+          id = "brightness";
+        }
+        {
+          enabled = false;
+          id = "tray";
+        }
+        {
+          enabled = false;
+          id = "keyboardLayout";
+        }
+      ];
+      islandHomeVolumeDisplay = "both";
+      islandHoverCloseDelay = 170;
+      islandHoverOpenDelay = 190;
+      islandInteractionMode = "hybrid";
+      islandMediaAutoSwitch = true;
+      islandMediaClockVisible = true;
+      islandMediaLyrics = false;
+      islandNotch = true;
+      islandNotificationBadgeClearOnOpen = true;
+      islandNotificationExpand = true;
+      islandOuterGap = 0;
+      islandPlacement = "free";
+      islandReserveThickness = 32;
+      islandSatelliteBackground = true;
+      islandSatelliteFollowInterfaceStyle = true;
+      islandSatelliteGap = 12;
+      islandSatelliteGothCorners = true;
+      islandSatellitePosition = "edges";
+      islandSatellitesEnabled = true;
+      islandUseOverlayLayer = false;
+      leftWidgets = [
+        {
+          dwlShowAllTags = true;
+          enabled = true;
+          groupWorkspaceApps = true;
+          id = "workspaceSwitcher";
+          maxWorkspaceIcons = 3;
+          reverseScrolling = false;
+          showOccupiedWorkspacesOnly = false;
+          showWorkspaceApps = true;
+          showWorkspaceIndex = true;
+          showWorkspaceName = false;
+          showWorkspacePadding = false;
+          workspaceAppIconSizeOffset = 0;
+          workspaceColorMode = "default";
+          workspaceDragReorder = true;
+          workspaceFocusedBorderColor = "primary";
+          workspaceFocusedBorderEnabled = false;
+          workspaceFocusedBorderThickness = 2;
+          workspaceFollowFocus = false;
+          workspaceIndicatorStyle = "pills";
+          workspaceOccupiedColorMode = "none";
+          workspaceUnfocusedColorMode = "default";
+          workspaceUrgentColorMode = "default";
+        }
+        {
+          enabled = true;
+          id = "separator";
+        }
+        {
+          enabled = true;
+          id = "mangoWmLayoutManager";
+        }
+        {
+          enabled = true;
+          id = "hiddenBar";
+        }
+        {
+          enabled = true;
+          id = "systemMonitorPlus";
+        }
+      ];
+      maximizeWidgetIcons = false;
+      maximizeWidgetText = false;
+      name = "Dot";
+      noBackground = false;
+      openOnOverview = false;
+      popupGapsAuto = true;
+      popupGapsManual = 4;
+      position = 0;
+      rightWidgets = [
+        {
+          enabled = true;
+          id = "githubHeatmapPlus";
+        }
+        {
+          enabled = true;
+          id = "githubInbox";
+        }
+        {
+          enabled = true;
+          id = "githubNotifier";
+        }
+        {
+          enabled = true;
+          id = "hiddenBar";
+        }
+        {
+          enabled = true;
+          id = "systemTray";
+        }
+        {
+          enabled = true;
+          id = "spacer";
+          size = 5;
+        }
+        {
+          enabled = true;
+          id = "dankKDEConnect";
+        }
+        {
+          enabled = true;
+          id = "battery";
+        }
+        {
+          enabled = true;
+          id = "spacer";
+          size = 5;
+        }
+        {
+          enabled = true;
+          id = "notificationButton";
+        }
+        {
+          enabled = true;
+          id = "volumeMixer";
+        }
+        {
+          controlCenterGroupOrder = [
+            "audio"
+            "bluetooth"
+            "network"
+            "vpn"
+            "microphone"
+            "brightness"
+            "battery"
+            "printer"
+            "screenSharing"
+            "idleInhibitor"
+            "doNotDisturb"
+          ];
+          enabled = true;
+          id = "controlCenterButton";
+          showAudioIcon = true;
+          showAudioPercent = true;
+          showBatteryIcon = false;
+          showBluetoothIcon = true;
+          showBrightnessIcon = false;
+          showBrightnessPercent = false;
+          showDoNotDisturbIcon = true;
+          showIdleInhibitorIcon = true;
+          showMicIcon = false;
+          showMicPercent = false;
+          showNetworkIcon = true;
+          showPrinterIcon = false;
+          showScreenSharingIcon = true;
+          showVpnIcon = true;
+        }
+      ];
+      screenPreferences = [
+        "all"
+      ];
+      shadowIntensity = 0;
+      showOnLastDisplay = true;
+      spacing = 0;
+      squareCorners = true;
+      transparency = 0.6;
+      visible = true;
+      widgetFollowInterfaceStyle = true;
+      widgetOutlineColor = "primary";
+      widgetOutlineEnabled = true;
+      widgetOutlineOpacity = 0.2;
+      widgetOutlineThickness = 1;
+      widgetPadding = 8;
+      widgetStyle = "segments";
+      widgetTransparency = 1;
+      island = false;
+      islandPalette = "default";
+      islandHighContrast = false;
+      islandFreeIconMode = "os";
+      islandRoutePowerMenu = "follow";
     }
   ];
   desktopWidgetInstances = [

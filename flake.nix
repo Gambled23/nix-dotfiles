@@ -143,6 +143,7 @@
       flake = false;
     };
 
+    # AI skill
     cybersecurity-skills = {
       url = "github:briiirussell/cybersecurity-skills";
       flake = false;

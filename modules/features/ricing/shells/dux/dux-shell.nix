@@ -19,6 +19,8 @@
       qt6Packages.qtwebsockets
       (pkgs.callPackage ./_dux-update-config.nix { inherit pkgs; })
       wf-recorder
+      libsecret
+      python3
     ];
 
     programs.dank-material-shell = {

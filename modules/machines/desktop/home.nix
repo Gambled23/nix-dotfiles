@@ -2,6 +2,7 @@
   flake.homeModules.machineDesktopHome = { pkgs, lib, config, ... }: {
     imports = [
       self.homeModules.antigravity-cli
+      self.homeModules.claude-code
       self.homeModules.mcpServers
       self.homeModules.kitty
       # self.homeModules.spotifyPlayer
