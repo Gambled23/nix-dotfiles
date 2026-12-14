@@ -4,6 +4,7 @@
       self.homeModules.antigravity-cli
       self.homeModules.claude-code
       self.homeModules.mcpServers
+      self.homeModules.zed-editor
       self.homeModules.kitty
       # self.homeModules.spotifyPlayer
       self.homeModules.yazi
@@ -18,31 +19,32 @@
     programs.matugen = {
       enable = true;
       variant = "dark"; # "dark" or "light" (selects matching template variant when specified)
-      # communityTemplates = [ 
-      #   "discord" 
-      #   "gimp" 
-      #   "steam" 
-      #   "vicinae"  
-      # ];
 
-      communityTemplates = [ 
-        "antigravity" 
-        # "spicetify" 
-        "spotifast" 
-        "discord" 
-        "gimp" 
-        "libreoffice" 
-        "vscode" 
-        "steam" 
-        "vicinae" 
-        "bat" 
-        "fzf" 
-        "lazygit" 
-        "tmux" 
-        "yazi" 
+      communityTemplates = [
+        "antigravity"
+        "bat"
+        "discord"
+        "fzf"
+        "gimp"
+        "herdr-app"
+        "herdr"
+        "lazygit"
+        "libreoffice"
+        "lsd"
+        "musescore"
+        # "spicetify"
+        "siyuan"
+        "spotifast"
+        "starship"
+        "steam"
+        "tmux"
+        "vscode"
+        "vicinae"
+        "yazi"
+        "zed"
       ];
     };
-    
+
     home.packages = with pkgs; [
       self.packages.${pkgs.stdenv.hostPlatform.system}.flash-kernelsu
 
@@ -55,8 +57,8 @@
       # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-no-fhs # Base App
       # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-ide-no-fhs # IDE
       # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli # CLI
-      
-      #* Media 
+
+      #* Media
       # inputs.metrolist.packages.${pkgs.stdenv.hostPlatform.system}.metrolist
       loupe # Image viewer
       vlc
@@ -97,10 +99,17 @@
       # inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
 
-    services.flatpak.packages = [
-      "com.artemchep.keyguard"
-      # "org.gnome.Epiphany"
-    ];
+    services.flatpak = {
+      enable = true;
+      update.onActivation = true;
+      update.auto = {
+        enable = true;
+        onCalendar = "weekly"; # e.g. "daily", "weekly", etc.
+      };
+      packages = [
+        "com.artemchep.keyguard"
+      ];
+    };
 
     xdg.mimeApps = {
       enable = true;

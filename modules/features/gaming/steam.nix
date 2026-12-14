@@ -56,7 +56,6 @@ in
       ];
     };
 
-    services.flatpak.enable = lib.mkDefault true;
   };
 
 #-----------------------------------------------------------------------
@@ -74,7 +73,6 @@ in
       };
     };
 
-    services.flatpak.enable = lib.mkDefault true;
   };
 
   flake.homeModules.sls-steam = { pkgs, ... }: {

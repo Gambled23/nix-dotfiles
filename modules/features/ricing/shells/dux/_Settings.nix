@@ -93,13 +93,37 @@
         displayPreferences = [
           "all"
         ];
-        shapeMode = "cookie";
+        shapeMode = "pill";
         syncPositionAcrossScreens = true;
       };
       enabled = true;
       id = "lw_1793990625318_y89f0ozi3";
       name = "Material Weather";
       widgetType = "materialWeather";
+    }
+    {
+      id = "lw_1797288407174_wslyxw4eo";
+      widgetType = "activateLinux";
+      name = "Activate Linux Watermark";
+      enabled = true;
+      config = {
+        syncPositionAcrossScreens = true;
+        displayPreferences = [
+          "all"
+        ];
+      };
+    }
+    {
+      id = "lw_1797288455383_sa375twe6";
+      widgetType = "lainWidget";
+      name = "Wired (Lain)";
+      enabled = true;
+      config = {
+        syncPositionAcrossScreens = true;
+        displayPreferences = [
+          "all"
+        ];
+      };
     }
   ];
   greeterWidgetInstances = [
@@ -226,6 +250,7 @@
   lockScreenShowPowerActions = true;
   lockScreenShowProfileImage = true;
   lockScreenShowWeather = false;
+  lockScreenFontFamily = "Google Sans Flex Thin";
   powerActionConfirm = true;
   powerActionHoldDuration = 0.5;
   powerMenuActions = [
@@ -379,6 +404,7 @@
       id = "brightnessSlider";
       row = 1;
       w = 4;
+      deviceName = "software:HDMI-A-1";
     }
     {
       col = 0;
@@ -653,7 +679,7 @@
     }
     {
       col = 4;
-      h = 2;
+      h = 1;
       id = "media";
       row = 5;
       w = 2;
@@ -708,14 +734,25 @@
       w = 1;
     }
     {
+      h = 1;
       id = "plugin_wellbeingInsights";
       w = 2;
-      h = 1;
+      col = 0;
+      row = 7;
     }
     {
+      h = 2;
       id = "plugin_aiOverviewControl";
       w = 2;
+      col = 4;
+      row = 6;
+    }
+    {
+      id = "plugin_quickCapture";
+      w = 2;
       h = 1;
+      col = 2;
+      row = 7;
     }
   ];
   dashOptions = {
@@ -1000,9 +1037,11 @@
       hoverPopouts = true;
       id = "default";
       innerPadding = 2;
+      island = true;
       islandCompactThickness = 38;
       islandDashTabs = true;
       islandFloating = false;
+      islandHighContrast = false;
       islandHomeClockDisplay = "both";
       islandHomeCompactTight = true;
       islandHomeLayout = [
@@ -1062,6 +1101,7 @@
       islandNotificationBadgeClearOnOpen = true;
       islandNotificationExpand = true;
       islandOuterGap = 0;
+      islandPalette = "default";
       islandPlacement = "free";
       islandReserveThickness = 32;
       islandSatelliteBackground = true;
@@ -1137,6 +1177,10 @@
         {
           enabled = true;
           id = "hiddenBar";
+        }
+        {
+          id = "aiOverviewControl";
+          enabled = true;
         }
         {
           enabled = true;
@@ -1217,9 +1261,6 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
-      island = true;
-      islandPalette = "default";
-      islandHighContrast = false;
     }
     {
       attachToScreenEdge = false;
@@ -1260,9 +1301,12 @@
       hoverPopouts = true;
       id = "dot1796921170180";
       innerPadding = 2;
+      island = false;
       islandCompactThickness = 38;
       islandDashTabs = true;
       islandFloating = false;
+      islandFreeIconMode = "os";
+      islandHighContrast = false;
       islandHomeClockDisplay = "both";
       islandHomeCompactTight = true;
       islandHomeLayout = [
@@ -1322,8 +1366,10 @@
       islandNotificationBadgeClearOnOpen = true;
       islandNotificationExpand = true;
       islandOuterGap = 0;
+      islandPalette = "default";
       islandPlacement = "free";
       islandReserveThickness = 32;
+      islandRoutePowerMenu = "follow";
       islandSatelliteBackground = true;
       islandSatelliteFollowInterfaceStyle = true;
       islandSatelliteGap = 12;
@@ -1477,11 +1523,6 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
-      island = false;
-      islandPalette = "default";
-      islandHighContrast = false;
-      islandFreeIconMode = "os";
-      islandRoutePowerMenu = "follow";
     }
   ];
   desktopWidgetInstances = [

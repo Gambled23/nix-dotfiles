@@ -65,6 +65,7 @@
         githubHeatmapPlus.enable = true;
         githubNotifier.enable = true;
         screenshotPlus.enable = true;
+        aiOverviewControl.enable = true;
       };
     };
 

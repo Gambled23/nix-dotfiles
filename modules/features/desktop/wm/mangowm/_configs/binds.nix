@@ -63,10 +63,10 @@ in
       "SUPER+SHIFT,Return,spawn,${terminal}"
       
       "SUPER,x,togglefloating"
-      "SUPER,c,spawn,code"
+      "SUPER,c,spawn,zeditor"
       "SUPER,v,spawn,${terminal} --class vim -e vim"
-      # "SUPER,b,spawn,flatpak run com.artemchep.keyguard"
-      "SUPER,b,spawn,bitwarden"
+      "SUPER,b,spawn,flatpak run com.artemchep.keyguard"
+      # "SUPER,b,spawn,bitwarden"
       "SUPER,n,spawn,${terminal} --class nix-rbd -e nh os switch"
 
 
