@@ -46,6 +46,13 @@
 
       # nchat # whatsapp cli
     ];
+
+    services.flatpak.packages = [
+      {
+        flatpakref = "https://viceverse-cz.github.io/Serein/flatpak/serein.flatpakref";
+        sha256 = "1ya81bdniq4rr0cn0cqs7qygxkrx9li9bwd7ycj50gmx34gnb9wn";
+      }
+    ];
     
     home.stateVersion = "26.11";
   };

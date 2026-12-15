@@ -100,6 +100,7 @@
           model_parameters = [];
         };
         disable_ai = false;
+        theme = "Noctalia Dark Transparent";
         vim = {
           cursor_shape = {
             normal = "block";

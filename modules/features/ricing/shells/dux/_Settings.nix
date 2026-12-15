@@ -102,28 +102,28 @@
       widgetType = "materialWeather";
     }
     {
-      id = "lw_1797288407174_wslyxw4eo";
-      widgetType = "activateLinux";
-      name = "Activate Linux Watermark";
-      enabled = true;
       config = {
-        syncPositionAcrossScreens = true;
         displayPreferences = [
           "all"
         ];
+        syncPositionAcrossScreens = true;
       };
+      enabled = true;
+      id = "lw_1797288407174_wslyxw4eo";
+      name = "Activate Linux Watermark";
+      widgetType = "activateLinux";
     }
     {
-      id = "lw_1797288455383_sa375twe6";
-      widgetType = "lainWidget";
-      name = "Wired (Lain)";
-      enabled = true;
       config = {
-        syncPositionAcrossScreens = true;
         displayPreferences = [
           "all"
         ];
+        syncPositionAcrossScreens = true;
       };
+      enabled = true;
+      id = "lw_1797288455383_sa375twe6";
+      name = "Wired (Lain)";
+      widgetType = "lainWidget";
     }
   ];
   greeterWidgetInstances = [
@@ -341,6 +341,7 @@
   ];
   currentThemeCategory = "dynamic";
   matugenScheme = "scheme-expressive";
+  matugenSourceMode = "dominant";
   matugenSeedColor = "";
   matugenSpec = "2025";
   runUserMatugenTemplates = true;
@@ -399,12 +400,12 @@
     }
     {
       col = 0;
+      deviceName = "software:HDMI-A-1";
       enabled = true;
       h = 1;
       id = "brightnessSlider";
       row = 1;
       w = 4;
-      deviceName = "software:HDMI-A-1";
     }
     {
       col = 0;
@@ -734,25 +735,25 @@
       w = 1;
     }
     {
+      col = 0;
       h = 1;
       id = "plugin_wellbeingInsights";
-      w = 2;
-      col = 0;
       row = 7;
+      w = 2;
     }
     {
+      col = 4;
       h = 2;
       id = "plugin_aiOverviewControl";
-      w = 2;
-      col = 4;
       row = 6;
+      w = 2;
     }
     {
-      id = "plugin_quickCapture";
-      w = 2;
-      h = 1;
       col = 2;
+      h = 1;
+      id = "plugin_quickCapture";
       row = 7;
+      w = 2;
     }
   ];
   dashOptions = {
@@ -1179,8 +1180,8 @@
           id = "hiddenBar";
         }
         {
-          id = "aiOverviewControl";
           enabled = true;
+          id = "aiOverviewControl";
         }
         {
           enabled = true;
@@ -1552,7 +1553,7 @@
         showTopProcesses = true;
         topProcessCount = 3;
         topProcessSortBy = "cpu";
-        transparency = 0.8;
+        transparency = 1;
       };
       enabled = true;
       id = "dw_1777310824911_teaguxvuv";
@@ -1571,7 +1572,7 @@
         showDate = false;
         showOnOverlay = false;
         style = "expressive";
-        transparency = 0.7;
+        transparency = 1;
       };
       enabled = true;
       id = "dw_1777310827092_9qci34nkt";
@@ -1580,6 +1581,7 @@
     }
     {
       config = {
+        backgroundOpacity = 100;
         displayPreferences = [
           {
             model = "Unknown";
@@ -1610,6 +1612,7 @@
     }
     {
       config = {
+        backgroundOpacity = 100;
         borderOpacity = 0;
         cookieRotation = true;
         displayPreferences = [

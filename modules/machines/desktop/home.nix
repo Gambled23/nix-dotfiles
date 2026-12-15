@@ -9,7 +9,6 @@
       # self.homeModules.spotifyPlayer
       self.homeModules.yazi
       self.homeModules.vicinae
-      self.homeModules.nixcord
       self.homeModules.mangowmHome
       # self.homeModules.noctalia5
       self.homeModules.duxShell
@@ -34,13 +33,17 @@
         "musescore"
         # "spicetify"
         "siyuan"
+        "speedcrunch"
         "spotifast"
         "starship"
         "steam"
+        "serein"
         "tmux"
         "vscode"
         "vicinae"
         "yazi"
+        "yapfast"
+        "zapfast"
         "zed"
       ];
     };
@@ -67,8 +70,8 @@
       inputs.nuvio.legacyPackages.${pkgs.stdenv.hostPlatform.system}.nuvio-desktop
 
       #* Messaging
-      altus
-      beeper
+      # beeper
+      zapfast
 
       # Theming
       # bibata-cursors
@@ -86,10 +89,10 @@
       gparted
       libreoffice-stable
       # nautilus
-      qalculate-gtk
       scrcpy
       seahorse # gnome keyring manager
       siyuan
+      speedcrunch
       # via
       wdisplays # wlr-randr gui
       bitwarden-desktop

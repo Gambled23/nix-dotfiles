@@ -14,9 +14,9 @@
       # Monitors
       wlr-randr
     ];
-    
+
     services.gnome.gnome-online-accounts.enable = true;
-    services.gnome.evolution-data-server.enable = true;    
+    services.gnome.evolution-data-server.enable = true;
     services.pipewire.enable = true;
     services.dbus.packages = [ pkgs.gcr_4 ];
     services.gnome.gnome-keyring.enable = true;
@@ -37,7 +37,7 @@
       extraPortals = with pkgs; [
         xdg-desktop-portal-wlr
         xdg-desktop-portal-gtk
-        xdg-desktop-portal-gnome 
+        xdg-desktop-portal-gnome
       ];
       wlr = {
         enable = true;
@@ -79,7 +79,7 @@
     imports = [
       inputs.mangowm.hmModules.mango
       hostconfig
-    ] 
+    ]
     ++ (builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./_configs))
     ++ (builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./_rules));
 
@@ -88,9 +88,8 @@
 
       settings = {
         exec_once = [
-          "systemctl --user restart noctalia"
-          "beeper"
-          "discord"
+          # "systemctl --user restart noctalia"
+          "zapfast"
           "kdeconnect-indicator"
           "wl-clip-persist --clipboard regular --reconnect-tries 0"
           "wl-paste --type text --watch cliphist store"
@@ -118,7 +117,7 @@
         ];
         xdgAutostart = true;
       };
-      
+
       extraConfig = ''
         ${lib.optionalString noctaliaEnabled "source = ./noctalia.conf\n"}
         ${lib.optionalString dmsEnabled "${dmsConfigSources}\n"}

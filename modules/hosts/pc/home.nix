@@ -17,6 +17,7 @@
       self.homeModules.machineCoreHome
       self.homeModules.machineDesktopHome
       inputs.nix-flatpak.homeManagerModules.nix-flatpak
+      self.homeModules.nixcord
       self.homeModules.sls-steam
       # self.homeModules.nix-crab
       self.homeModules.spicetify

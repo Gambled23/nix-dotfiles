@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.homeModules.stylix = { pkgs, config, ... }: let 
+  flake.homeModules.stylix = { pkgs, config, ... }: let
     theme = "${pkgs.base16-schemes}/share/themes/gruvbox-dark-medium.yaml";
   in {
     imports = [
@@ -11,7 +11,7 @@
       autoEnable = true;
       overlays.enable = false;
       base16Scheme = theme;
-      
+
       fonts = {
         serif = {
           package = pkgs.dejavu_fonts;
@@ -65,6 +65,7 @@
         vicinae.enable = false;
         vscode.enable = false;
         yazi.enable = false;
+        zed.enable = false;
       };
     };
   };

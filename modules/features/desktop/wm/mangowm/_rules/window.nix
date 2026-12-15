@@ -3,11 +3,8 @@
   wayland.windowManager.mango.settings = {
     # window_rule = "tags:9,monitor:HDMI-A-1,app_id:discord";
     window_rule =[
-      "app_id:Altus,tags:8,is_open_silent:1"
-      "app_id:Beeper,tags:8,is_open_silent:1"
-      "app_id:discord,tags:8,is_open_silent:1"
-      "app_id:spotify,tags:9,is_open_silent:1"
-      "app_id:spotifast,tags:9,is_open_silent:1"
+      "app_id:Altus|Beeper|zapfast|cz.viceverse.serein|discord,tags:8,is_open_silent:1"
+      "app_id:spotify|spotifast,tags:9,is_open_silent:1"
       # "app_id:spotify_player,tags:9,is_open_silent:1"
       "app_id:steam,tags:7,is_open_silent:1"
       "app_id:com.stremio.stremio,tags:6"

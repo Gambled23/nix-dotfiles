@@ -31,10 +31,10 @@
         "ctrl+shift+]" = "next_tab";
       };
       settings = {
-        background_opacity = 0.5;
+        background_opacity = 0.7;
         confirm_os_window_close = 0;
       };
-      
+
       # include themes/noctalia.conf
       extraConfig = ''
         include dank-tabs.conf
