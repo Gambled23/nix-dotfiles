@@ -13,6 +13,7 @@
           "https://jovian.cachix.org/"
           "https://niri.cachix.org/"
           "https://nix-community.cachix.org/"
+          "https://nix-cache.duxlabs.dev"
         ];
 
         trusted-substituters = [
@@ -26,8 +27,9 @@
           "https://jovian.cachix.org/"
           "https://niri.cachix.org/"
           "https://nix-community.cachix.org/"
+          "https://nix-cache.duxlabs.dev"
         ];
-        
+
         trusted-public-keys = [
           "hyprland.cachix.org-1:a7pgxzMz7+chwVL3/pzj6jIBMioiJM7ypFP8PwtkuGc="
           "vicinae.cachix.org-1:1kDrfienkGHPYbkpNj1mWTr7Fm1+zcenzgTizIcI3oc="
@@ -38,6 +40,7 @@
           "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
           "jovian.cachix.org-1:8Vq4Txku6VZIRhYrHYki3Ab9XHJRoWmdYqMqj4rB/Uc="
           "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+          "dux-1:lrBykuzHKu9F6WsCbK83C9/uOrfqUY1kflRZtrUcMF0="
         ];
       };
     };

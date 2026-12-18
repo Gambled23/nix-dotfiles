@@ -37,8 +37,8 @@
       # jdk25_headless
 
       #* music
-      # inputs.spotifast.packages."${pkgs.stdenv.hostPlatform.system}".default
-      spotifast
+      inputs.spotifast.packages."${pkgs.stdenv.hostPlatform.system}".default
+      # spotifast
 
       #* utils
       # moonlight-qt
@@ -53,7 +53,7 @@
         sha256 = "1ya81bdniq4rr0cn0cqs7qygxkrx9li9bwd7ycj50gmx34gnb9wn";
       }
     ];
-    
+
     home.stateVersion = "26.11";
   };
 
