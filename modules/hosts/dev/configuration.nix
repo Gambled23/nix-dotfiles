@@ -53,5 +53,11 @@
     services.flatpak.enable = true; # Enable flatpak
 
     home-manager.users.gambled = self.homeModules.gambledModule;
+
+    services.asusd.enable = true;
+
+    # nixpkgs.config.permittedInsecurePackages = [
+    #   "electron-40.10.5"
+    # ];
   };
 }

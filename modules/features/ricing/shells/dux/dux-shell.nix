@@ -38,7 +38,7 @@
       plugins = {
         volumeMixer.enable = true;
         usbManager.enable = true;
-        mediaPlayer.enable = true;  
+        mediaPlayer.enable = true;
         dankKDEConnect.enable = true;
         # screencastPicker.enable = true;
         # ssshMonitor.enable = true;
@@ -66,6 +66,10 @@
         githubNotifier.enable = true;
         screenshotPlus.enable = true;
         aiOverviewControl.enable = true;
+        activateLinux.enable = true;
+        nothingClock.enable = true;
+        wallhavenCarousel.enable = true;
+        wellbeingInsights.enable = true;
       };
     };
 

@@ -20,6 +20,7 @@
 
       supportedFilesystems = [ "ntfs" ];
       loader = {
+        # timeout = 0;
         systemd-boot.enable = false;
         efi.canTouchEfiVariables = true;
         grub = {
@@ -28,6 +29,11 @@
           efiSupport = true;
           useOSProber = true;
           timeoutStyle = "menu";
+          extraEntries = ''
+            menuentry "UEFI Firmware Settings" {
+              fwsetup
+            }
+          '';
         };
       };
     };
