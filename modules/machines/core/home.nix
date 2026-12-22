@@ -9,7 +9,7 @@
       self.homeModules.neovim
       self.homeModules.ssh
       self.homeModules.starship
-      self.homeModules.stylix
+      # self.homeModules.stylix
       self.homeModules.themeOptions
       self.homeModules.zoxide
       self.homeModules.zsh
@@ -64,7 +64,7 @@
       gtk4.extraCss = lib.mkIf dmsEnabled dmsCss;
     };
 
-    qt = let 
+    qt = let
       qtsettings = {
         Appearance = {
           icon_theme = config.theme.iconTheme.name;

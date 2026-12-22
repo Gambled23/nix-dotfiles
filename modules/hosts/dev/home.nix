@@ -37,8 +37,8 @@
       # jdk25_headless
 
       #* music
-      inputs.spotifast.packages."${pkgs.stdenv.hostPlatform.system}".default
-      # spotifast
+      # inputs.spotifast.packages."${pkgs.stdenv.hostPlatform.system}".default
+      spotifast
 
       #* utils
       # moonlight-qt

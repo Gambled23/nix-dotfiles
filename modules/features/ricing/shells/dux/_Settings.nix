@@ -282,6 +282,7 @@
       spacing = 8;
       itemSpacing = 8;
       margin = 15;
+      notch = false;
       bottomGap = 0;
       transparency = 0.6;
       followInterfaceStyle = false;
@@ -312,8 +313,8 @@
       maxVisibleApps = 0;
       maxVisibleRunningApps = 0;
       showOverflowBadge = true;
-      showTrash = false;
-      trashFileManager = "custom";
+      showTrash = true;
+      trashFileManager = "default";
       trashCustomCommand = "yazi";
       magnification = false;
       magnificationScale = 130;
@@ -564,23 +565,23 @@
       w = 3;
     }
     {
-      id = "builtin_config_profiles";
       enabled = true;
-      w = 3.5;
       h = 1;
+      id = "builtin_config_profiles";
+      w = 3.5;
     }
     {
-      id = "screenshot";
       enabled = true;
-      w = 3.5;
       h = 1;
+      id = "screenshot";
+      w = 3.5;
     }
   ];
   workspaceNameIcons = {
   
   };
   scrollTitleEnabled = true;
-  audioVisualizerEnabled = false;
+  audioVisualizerEnabled = true;
   audioWheelScrollAmount = 1;
   bluetoothMprisEnabled = false;
   appIdSubstitutions = [
@@ -635,32 +636,40 @@
   dashTabsEvenlySpaced = true;
   dashTabs = [
     {
-      enabled = true;
       id = "overview";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "media";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "notifications";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "weather";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "wellbeing";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "wallpaper";
+      enabled = true;
     }
     {
-      enabled = true;
       id = "settings";
+      enabled = true;
+    }
+    {
+      id = "plugin_homeAssistantDash";
+      enabled = true;
+    }
+    {
+      id = "profiles";
+      enabled = false;
     }
   ];
   dashCards = [
@@ -715,50 +724,50 @@
     }
     {
       col = 0;
-      h = 1;
-      id = "sysmon";
-      row = 5;
-      w = 2;
-      instanceId = "network-7";
       config = {
-        layout = "tiles";
-        style = "icon";
         graphInterval = 300;
+        layout = "tiles";
         metrics = [
           {
             device = "net";
+            graph = true;
+            on = true;
             vals = [
               "down"
               "up"
             ];
-            graph = true;
-            on = true;
           }
         ];
+        style = "icon";
       };
+      h = 1;
+      id = "sysmon";
+      instanceId = "network-7";
+      row = 5;
+      w = 2;
     }
     {
       col = 3;
-      h = 1;
-      id = "sysmon";
-      row = 6;
-      w = 1;
-      instanceId = "memory-8";
       config = {
-        layout = "tiles";
-        style = "icon";
         graphInterval = 300;
+        layout = "tiles";
         metrics = [
           {
             device = "memory";
+            graph = true;
+            on = true;
             vals = [
               "used"
             ];
-            graph = true;
-            on = true;
           }
         ];
+        style = "icon";
       };
+      h = 1;
+      id = "sysmon";
+      instanceId = "memory-8";
+      row = 6;
+      w = 1;
     }
     {
       col = 0;
@@ -769,51 +778,51 @@
     }
     {
       col = 3;
-      h = 1;
-      id = "sysmon";
-      row = 5;
-      w = 1;
-      instanceId = "cpu-10";
       config = {
-        layout = "tiles";
-        style = "icon";
         graphInterval = 300;
+        layout = "tiles";
         metrics = [
           {
             device = "cpu";
+            graph = true;
+            on = true;
             vals = [
               "usage"
               "temp"
             ];
-            graph = true;
-            on = true;
           }
         ];
+        style = "icon";
       };
+      h = 1;
+      id = "sysmon";
+      instanceId = "cpu-10";
+      row = 5;
+      w = 1;
     }
     {
       col = 2;
-      h = 1;
-      id = "sysmon";
-      row = 6;
-      w = 1;
-      instanceId = "disk-11";
       config = {
-        layout = "tiles";
-        style = "icon";
         graphInterval = 300;
+        layout = "tiles";
         metrics = [
           {
             device = "disk";
+            graph = true;
+            mount = "/";
+            on = true;
             vals = [
               "space"
             ];
-            mount = "/";
-            graph = true;
-            on = true;
           }
         ];
+        style = "icon";
       };
+      h = 1;
+      id = "sysmon";
+      instanceId = "disk-11";
+      row = 6;
+      w = 1;
     }
     {
       col = 0;
@@ -831,109 +840,109 @@
       weight = 700;
     };
     media = {
-      panelColumns = 5;
-      artStyle = "squircle";
       animatedArt = true;
+      artStyle = "squircle";
+      panelColumns = 5;
+    };
+    notifications = {
+      panelColumns = 5;
+      panelRows = 8;
+    };
+    wallpaper = {
+      columns = 5;
+      filename = false;
     };
     weather.widgets = [
       {
-        id = "conditions";
-        w = 2;
-        h = 2;
-        tone = "primary";
         city = false;
         col = 2;
+        h = 2;
+        id = "conditions";
         row = 0;
+        tone = "primary";
+        w = 2;
       }
       {
+        col = 1;
+        forecast = "chart";
+        h = 2;
         id = "hourly";
+        row = 4;
         w = 3;
-        h = 2;
-        forecast = "chart";
-        col = 1;
-        row = 4;
       }
       {
+        col = 0;
+        graphics = true;
+        h = 2;
         id = "uv";
-        w = 1;
-        h = 2;
-        graphics = true;
-        tone = "";
-        col = 0;
         row = 6;
+        tone = "";
+        w = 1;
       }
       {
+        col = 0;
+        graphics = true;
+        h = 2;
         id = "precipitation";
-        w = 1;
-        h = 2;
-        graphics = true;
-        tone = "";
-        col = 0;
         row = 4;
+        tone = "";
+        w = 1;
       }
       {
+        col = 1;
+        h = 2;
         id = "sun";
-        w = 1;
-        h = 2;
-        tone = "";
-        col = 1;
         row = 0;
+        tone = "";
+        w = 1;
       }
       {
-        id = "humidity";
-        w = 1;
-        h = 2;
-        graphics = true;
-        tone = "";
         col = 2;
+        graphics = true;
+        h = 2;
+        id = "humidity";
         row = 6;
+        tone = "";
+        w = 1;
       }
       {
+        col = 0;
+        h = 2;
         id = "moon";
-        w = 1;
-        h = 2;
-        tone = "";
-        col = 0;
         row = 0;
+        tone = "";
+        w = 1;
       }
       {
-        id = "wind";
-        w = 1;
-        h = 2;
-        graphics = true;
-        tone = "";
         col = 1;
-        row = 6;
-      }
-      {
-        id = "visibility";
-        w = 1;
-        h = 2;
         graphics = true;
-        tone = "";
-        col = 3;
+        h = 2;
+        id = "wind";
         row = 6;
+        tone = "";
+        w = 1;
       }
       {
-        id = "daily";
-        w = 4;
+        col = 3;
+        graphics = true;
         h = 2;
-        forecast = "chart";
+        id = "visibility";
+        row = 6;
+        tone = "";
+        w = 1;
+      }
+      {
         col = 0;
+        forecast = "chart";
+        h = 2;
+        id = "daily";
         row = 2;
+        w = 4;
       }
     ];
     wellbeing = {
       panelColumns = 5;
       panelRows = 8;
-    };
-    notifications = {
-      panelRows = 8;
-      panelColumns = 5;
-    };
-    wallpaper = {
-      columns = 5;
-      filename = false;
     };
   };
   wellbeingEnabled = true;
@@ -941,6 +950,11 @@
   iconThemeDark = "System Default";
   iconThemePerMode = false;
   iconFolderRecolor = true;
+  iconAppStyle = "color";
+  iconFinish = "flat";
+  iconFinishStrength = 30;
+  iconTileColor = "app";
+  iconColorSource = "score";
   cursorSettings = {
     dwl.cursorHideTimeout = 0;
     hyprland = {
@@ -963,6 +977,7 @@
   notepadLastCustomTransparency = 0.7;
   soundsEnabled = true;
   useSystemSoundTheme = false;
+  soundLogin = true;
   soundNewNotification = true;
   soundVolumeChanged = true;
   soundPluggedIn = true;
@@ -1027,8 +1042,8 @@
   lockScreenScrimOpacity = 30;
   lockScreenVideoEnabled = false;
   notificationTimeoutLow = 5000;
-  notificationTimeoutNormal = 5000;
-  notificationTimeoutCritical = 0;
+  notificationTimeoutNormal = 8000;
+  notificationTimeoutCritical = 30000;
   notificationCompactMode = true;
   notificationShowTimeoutBar = false;
   notificationPopupPosition = (-1);
@@ -1055,10 +1070,13 @@
   osdVolumeEnabled = true;
   osdMediaVolumeEnabled = true;
   osdMediaPlaybackEnabled = true;
+  osdBreakReminderEnabled = true;
   osdBrightnessEnabled = true;
   osdIdleInhibitorEnabled = true;
+  osdDoNotDisturbEnabled = true;
   osdMicMuteEnabled = true;
   osdCapsLockEnabled = true;
+  osdKeyboardLayoutEnabled = true;
   osdPowerProfileEnabled = true;
   osdAudioOutputEnabled = true;
   osdWorkspaceEnabled = true;
@@ -1135,48 +1153,28 @@
       islandHomeCompactTight = true;
       islandHomeLayout = [
         {
+          id = "mangoWmLayoutManager";
           enabled = true;
-          id = "volume";
         }
         {
-          enabled = true;
-          id = "clock";
-        }
-        {
-          enabled = true;
-          id = "privacy";
-        }
-        {
-          enabled = true;
-          id = "notifications";
-        }
-        {
-          enabled = false;
-          id = "media";
-        }
-        {
-          enabled = false;
-          id = "workspaces";
-        }
-        {
-          enabled = false;
-          id = "status";
-        }
-        {
-          enabled = true;
           id = "weather";
+          enabled = true;
         }
         {
-          enabled = false;
-          id = "brightness";
+          id = "clock";
+          enabled = true;
         }
         {
-          enabled = false;
-          id = "tray";
+          id = "privacy";
+          enabled = true;
         }
         {
-          enabled = false;
-          id = "keyboardLayout";
+          id = "notifications";
+          enabled = true;
+        }
+        {
+          id = "clipboard";
+          enabled = true;
         }
       ];
       islandHomeVolumeDisplay = "both";
@@ -1193,6 +1191,7 @@
       islandPalette = "default";
       islandPlacement = "free";
       islandReserveThickness = 32;
+      islandRouteLauncher = "follow";
       islandSatelliteBackground = true;
       islandSatelliteFollowInterfaceStyle = true;
       islandSatelliteGap = 12;
@@ -1231,14 +1230,6 @@
         }
         {
           enabled = true;
-          id = "mangoWmLayoutManager";
-        }
-        {
-          enabled = true;
-          id = "hiddenBar";
-        }
-        {
-          enabled = true;
           id = "systemMonitorPlus";
         }
       ];
@@ -1254,10 +1245,6 @@
         {
           enabled = true;
           id = "githubHeatmapPlus";
-        }
-        {
-          enabled = true;
-          id = "githubInbox";
         }
         {
           enabled = true;
@@ -1350,7 +1337,6 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
-      islandRouteLauncher = "follow";
     }
     {
       attachToScreenEdge = false;
@@ -1618,6 +1604,7 @@
   desktopWidgetInstances = [
     {
       config = {
+        barOrientation = "vertical";
         colorMode = "primary";
         customColor = "#ffffff";
         displayPreferences = [
@@ -1627,80 +1614,57 @@
           }
         ];
         graphInterval = 60;
-        showHeader = true;
-        showTopProcesses = true;
-        topProcessCount = 3;
-        topProcessSortBy = "cpu";
-        transparency = 1;
+        layout = "bars";
         metrics = [
           {
             device = "cpu";
+            graph = true;
+            on = true;
             vals = [
               "usage"
               "temp"
             ];
-            graph = true;
-            on = true;
           }
           {
             device = "memory";
+            graph = true;
+            on = true;
             vals = [
               "used"
             ];
-            graph = true;
-            on = true;
           }
           {
             device = "net";
+            graph = true;
+            on = true;
             vals = [
               "down"
               "up"
             ];
-            graph = true;
-            on = true;
           }
           {
             device = "disk";
+            graph = true;
+            on = true;
             vals = [
               "read"
               "write"
               "space"
             ];
-            graph = true;
-            on = true;
           }
         ];
-        layout = "bars";
+        showHeader = true;
+        showTopProcesses = true;
         style = "icon";
-        barOrientation = "vertical";
+        topProcessCount = 3;
+        topProcessSortBy = "cpu";
+        transparency = 1;
       };
       enabled = true;
       id = "dw_1777310824911_teaguxvuv";
       name = "System Monitor";
       widgetType = "systemMonitor";
-    }
-    {
-      config = {
-        colorMode = "primary";
-        customColor = "#ffffff";
-        displayPreferences = [
-          "all"
-        ];
-        showAnalogNumbers = false;
-        showAnalogSeconds = true;
-        showDate = false;
-        showOnOverlay = false;
-        style = "expressive";
-        transparency = 0.5;
-        weight = 900;
-        rounded = true;
-        twoTone = true;
-        showDigitalSeconds = false;
-      };
-      enabled = true;
-      id = "dw_1777310827092_9qci34nkt";
-      name = "Desktop Clock";
-      widgetType = "desktopClock";
+      group = null;
     }
     {
       config = {
@@ -1739,12 +1703,16 @@
         borderOpacity = 0;
         cookieRotation = true;
         displayPreferences = [
-          "all"
+          {
+            model = "Unknown";
+            modelIndex = 0;
+            name = "eDP-1";
+          }
         ];
         filterDuplicates = true;
         lyricAlignment = "center";
         preferredPlayer = "auto";
-        showLyrics = false;
+        showLyrics = true;
         showVisualizer = true;
       };
       enabled = true;
@@ -1809,6 +1777,21 @@
       id = "dw_1795544587584_m7azxwd7n";
       name = "Dank RSS Widget";
       widgetType = "dankRssWidget";
+    }
+    {
+      config = {
+        accentColorSource = "primary";
+        backgroundOpacity = 80;
+        displayPreferences = [
+          "all"
+        ];
+        style = "digital";
+        themeMode = "dark";
+      };
+      enabled = true;
+      id = "dw_1797877022760_q6tbt2a1r";
+      name = "Nothing Clock";
+      widgetType = "nothingClock";
     }
   ];
   desktopWidgetGroups = [
