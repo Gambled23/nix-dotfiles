@@ -12,7 +12,7 @@
       self.nixosModules.machineDesktop
       self.nixosModules.bootGrub
       self.nixosModules.docker
-      self.nixosModules.printing 
+      self.nixosModules.printing
       self.nixosModules.gnomeBoxes
     ];
   };
@@ -53,9 +53,5 @@
     services.flatpak.enable = true; # Enable flatpak
 
     home-manager.users.gambled = self.homeModules.gambledModule;
-  
-    # nixpkgs.config.permittedInsecurePackages = [
-    #   "electron-40.10.5"
-    # ];
   };
 }

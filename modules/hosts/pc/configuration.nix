@@ -9,6 +9,7 @@
       self.nixosModules.bootGrub
       self.nixosModules.glances
       self.nixosModules.steam
+      self.nixosModules.pengvin
       self.nixosModules.sls-steam
       # self.nixosModules.nix-crab
       self.nixosModules.sunshine
@@ -36,10 +37,10 @@
     systemd.services.lactd.wantedBy = [ "multi-user.target" ];
 
     # networking.networkmanager = {
-    #   insertNameservers = [ 
+    #   insertNameservers = [
     #     "192.168.1.27"
     #     "1.1.1.1"
-    #     "8.8.8.8" 
+    #     "8.8.8.8"
     #   ];
     # };
 

@@ -11,7 +11,7 @@
       inputs.vicinae.nixosModules.default
     ];
 
-    environment.systemPackages = with pkgs; [    
+    environment.systemPackages = with pkgs; [
       # Clipboard
       cliphist
       wl-clipboard
@@ -29,17 +29,18 @@
       pulsemeeter
       wireplumber
       sof-firmware # audio via hdmi
+      radicle-node # for gta vi pengvin launcher
 
       # Secrets
       sops
-      age    
+      age
     ];
 
     programs.appimage = {
       enable = true;
       binfmt = true;
     };
-    
+
     services.libinput.enable = true; # Enable touchpad support
 
     # amdgpu
@@ -63,7 +64,7 @@
     nixpkgs.config.android_sdk.accept_license = true;
 
     programs.kdeconnect.enable = true;
-    
+
     # Miracast
     networking.firewall = {
       trustedInterfaces = [ "p2p-wl+" ];
@@ -95,6 +96,10 @@
       nerd-fonts.jetbrains-mono
       nerd-fonts.caskaydia-cove
       texlivePackages.alfaslabone
+    ];
+
+    nixpkgs.config.permittedInsecurePackages = [
+      "radicle-node-1.10.3"
     ];
   };
 }

@@ -6,7 +6,7 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
     omnibin.url = "github:fzakaria/omnibin";
-    
+
     nixcord.url = "github:kaylorben/nixcord";
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
     spotifast = {
@@ -148,6 +148,8 @@
       url = "github:briiirussell/cybersecurity-skills";
       flake = false;
     };
+
+    pengvin.url = "path:/home/gambled/Codes/PengVIn";
 
     # zen-browser = {
     #   url = "github:youwen5/zen-browser-flake";
