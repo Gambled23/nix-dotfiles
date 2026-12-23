@@ -3,7 +3,7 @@
     imports = [
       inputs.vicinae.homeManagerModules.default
     ];
-    
+
     programs.vicinae = {
       enable = true;
       # package = inputs.vicinae.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
@@ -72,6 +72,7 @@
         port-killer
         ssh
         zoxide-recent-directories
+        game-launcher
       ];
     };
   };

@@ -80,11 +80,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797532917,
-        "narHash": "sha256-klyRuyYoPn8OivfJsH78B3ZKx45ZFWl6fWTuaVVN7jo=",
+        "lastModified": 1797963555,
+        "narHash": "sha256-t/IkYb0w7Mh57Q2ZBLLt9Q0wkRcWEkr+8ZuMdyGSxoU=",
         "ref": "refs/heads/main",
-        "rev": "b87f80b3a95be8ae53ad1da1d1fdb2df1359ade1",
-        "revCount": 378,
+        "rev": "ebe3e006874de227f87aa2451e5105ad985f1f2f",
+        "revCount": 393,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/nixos.git"
       },
@@ -230,15 +230,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797522061,
-        "narHash": "sha256-I3lm4zhfgWnvXhipCyZqyB9FgHq5CiBjERAzWMIB7RA=",
-        "ref": "refs/heads/main",
-        "rev": "6fdf2240aab15e24281c4950dff83636f5272a73",
-        "revCount": 17,
+        "lastModified": 1797879218,
+        "narHash": "sha256-0TvwKt6JQoMV3KB8BmbKe5S0vsSJfNOt7BILkZamJtk=",
+        "ref": "production",
+        "rev": "25d6425547de2083875fc088aed7d1d8c04a64a5",
+        "revCount": 21,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/QR.git"
       },
       "original": {
+        "ref": "production",
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/QR.git"
       }
@@ -1004,11 +1005,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797530965,
-        "narHash": "sha256-2xv7UKmhc74NRdesBWEGUc5h1e74wAGIZf6TiIu7BCE=",
+        "lastModified": 1797963346,
+        "narHash": "sha256-nDPogCyEGKHQqD4rUKiZEwcnsckpdqHRMCWhqwr6lfg=",
         "ref": "production",
-        "rev": "9807bf82b587a804c10e95d747e4296b895f3856",
-        "revCount": 877,
+        "rev": "76f3a5aa9f1321bc64d133104bd2bd8900db7bd2",
+        "revCount": 894,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/identity.git"
       },
@@ -1214,11 +1215,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797523507,
-        "narHash": "sha256-wyh7TwcqbfFIGa9eq2kUOalwsE9tJ1HkpFU1cBLM5h4=",
+        "lastModified": 1797885157,
+        "narHash": "sha256-jvF/MnLo/zdK/UOfcjLCWt+Xv2DGX659rcdIZqs6ZHE=",
         "ref": "production",
-        "rev": "6091fc1e9284b697f364117c154f0260ea2a4956",
-        "revCount": 116,
+        "rev": "635dd89c588bba03de26eb46ed688f88fa44c131",
+        "revCount": 128,
         "type": "git",
         "url": "ssh://git@github.com/angelsistemacng/MInutas-CNG.git"
       },
@@ -1875,15 +1876,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797522061,
-        "narHash": "sha256-Rt4MxmEGDshXb5Qns7LS4/KeAnM1cFWZ5nZ4kOJMreU=",
-        "ref": "refs/heads/main",
-        "rev": "93858d538f39653488ab5bbb1353463759bdc71b",
-        "revCount": 389,
+        "lastModified": 1797870964,
+        "narHash": "sha256-LSEPzN9UN4vh4yQ76IuWVwP+jCa0HHlIxbRp+sKXz+U=",
+        "ref": "production",
+        "rev": "437a5fa84390b515d31c8eb0f52e30ba101f625a",
+        "revCount": 392,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/open-bsp-ui.git"
       },
       "original": {
+        "ref": "production",
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/open-bsp-ui.git"
       }
@@ -1912,15 +1914,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797462116,
-        "narHash": "sha256-W5+Kbhy87EMHM/JP4yXPwG5Pr8TXlxsZgPBM1rmqNiQ=",
-        "ref": "refs/heads/main",
-        "rev": "654aeeabecdab5b2b50b5dfef6d7dbb6e394eb4f",
-        "revCount": 50,
+        "lastModified": 1797871732,
+        "narHash": "sha256-5nvgPRC0zvCfRupgD6HkBqyxoauiSCv7kCXQwFFKgrE=",
+        "ref": "production",
+        "rev": "071581d650a7a71825a958557792fa85c30c746d",
+        "revCount": 66,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/quiniela.git"
       },
       "original": {
+        "ref": "production",
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/quiniela.git"
       }

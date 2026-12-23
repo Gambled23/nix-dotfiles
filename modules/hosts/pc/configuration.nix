@@ -28,9 +28,10 @@
       lsfg-vk-ui # Loseless scaling
       lact # gpu overclocking
       i2c-tools # for monitoring sensors
-      eden
-      dolphin-emu
+      # eden
+      # dolphin-emu
       dotnet-runtime_9
+      radicle-node
     ];
 
     systemd.packages = with pkgs; [ lact ];

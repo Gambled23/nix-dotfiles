@@ -1,5 +1,5 @@
 { pkgs, config, lib, ... }:
-let 
+let
   scrcpy-desktop = "scrcpy-desktop";
   scrcpy-phone = "scrcpy-phone";
   terminal="${pkgs.kitty}/bin/kitty";
@@ -9,7 +9,7 @@ let
   web_browser = "google-chrome-stable";
   noctaliaEnabled = lib.attrByPath [ "programs" "noctalia" "enable" ] false config;
   dmsEnabled = lib.attrByPath [ "programs" "dank-material-shell" "enable" ] false config;
-in 
+in
 {
   wayland.windowManager.mango.settings = {
     focus_cross_monitor = 1;
@@ -38,7 +38,7 @@ in
       "SUPER+SHIFT,9,tagsilent,9"
 
       "ALT,Tab,overcircle,next"
-      
+
       "SUPER,Escape,spawn,${terminal} --class btop -e btop"
 
       "SUPER,q,killclient"
@@ -61,7 +61,7 @@ in
       "SUPER,g,spawn,${terminal} --class lazygit -e lazygit"
       "SUPER,Return,spawn,${modal_terminal}"
       "SUPER+SHIFT,Return,spawn,${terminal}"
-      
+
       "SUPER,x,togglefloating"
       "SUPER,c,spawn,zeditor"
       "SUPER,v,spawn,${terminal} --class vim -e vim"
@@ -123,7 +123,7 @@ in
       "ALT,3,spawn,${pkgs.playerctl}/bin/playerctl next"
 
       "NONE,XF86AudioMute,spawn,${pkgs.playerctl}/bin/playerctl play-pause"
-      # keyboard scrollwheel 
+      # keyboard scrollwheel
 
       "SUPER,XF86AudioRaiseVolume,viewtoright_have_client"
       "SUPER,XF86AudioLowerVolume,viewtoleft_have_client"
@@ -131,11 +131,11 @@ in
       "ALT,XF86AudioLowerVolume,spawn,${pkgs.playerctl}/bin/playerctl previous"
 
       # Keymaps
-      "ALT,c,setkeymode,resize"  
-      "ALT,v,setkeymode,vicinae" 
-      
+      "ALT,c,setkeymode,resize"
+      "ALT,v,setkeymode,vicinae"
+
       # Specific keybindings for shells
-    ] 
+    ]
     ++ lib.optionals noctaliaEnabled [
       "ALT,0,spawn,noctalia msg volume-up 1"
       "ALT,9,spawn,noctalia msg volume-down 1"
@@ -147,7 +147,7 @@ in
       "none,Print,spawn,noctalia msg screenshot-region"
       "SUPER,z,spawn,noctalia msg panel-toggle ezequiel/mango_layouts:panel"
       "SUPER,m,spawn,noctalia msg session lock"
-    ] 
+    ]
     ++ lib.optionals dmsEnabled [
       "ALT,0,spawn,dms ipc call audio increment 1"
       "ALT,9,spawn,dms ipc call audio decrement 1"
@@ -159,7 +159,7 @@ in
       "none,Print,spawn,dms ipc call screenshotPlus capture"
       "SUPER,m,spawn,dms ipc call lock lock"
       "CTRL+ALT,Delete,spawn,dms ipc call powermenu toggle"
-      
+
     ];
 
     mousebind = [
@@ -177,7 +177,7 @@ in
       "none,right,3,focusdir,right"
       "none,up,3,focusdir,up"
       "none,down,3,focusdir,down"
-      
+
       "SUPER,left,3,exchange_client,left"
       "SUPER,right,3,exchange_client,right"
       "SUPER,up,3,exchange_client,up"
@@ -211,6 +211,7 @@ in
           "SUPER,o,spawn,vicinae vicinae://launch/@knoopx/vicinae-extension-nix-0/options"
           "SUPER,e,spawn,vicinae vicinae://launch/core/search-emojis"
           "SUPER,k,spawn,vicinae vicinae://launch/@leonkohli/vicinae-extension-process-manager-0/kill"
+          "SUPER,z,spawn,vicinae vicinae://launch/@c4n4m1/vicinae-extension-zoxide-recent-directories-0/recent-directories"
         ];
       };
     };

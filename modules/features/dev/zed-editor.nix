@@ -3,7 +3,7 @@
     programs.zed-editor = {
       enable = true;
       enableMcpIntegration = true;
-      defaultEditor = true;
+      defaultEditor = false;
       mutableUserDebug = true;
       mutableUserKeymaps = true;
       mutableUserSettings = true;
@@ -12,6 +12,15 @@
       extensions = [
         "nix"
         "html"
+      ];
+
+      userKeymaps = [
+        {
+          context = "Workspace";
+          bindings = {
+            ctrl-shift-t = "workspace::NewTerminal";
+          };
+        }
       ];
 
       userSettings = {

@@ -636,40 +636,40 @@
   dashTabsEvenlySpaced = true;
   dashTabs = [
     {
+      enabled = true;
       id = "overview";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "media";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "notifications";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "weather";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "wellbeing";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "wallpaper";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "settings";
-      enabled = true;
     }
     {
+      enabled = true;
       id = "plugin_homeAssistantDash";
-      enabled = true;
     }
     {
-      id = "profiles";
       enabled = false;
+      id = "profiles";
     }
   ];
   dashCards = [
@@ -993,6 +993,8 @@
   batteryProfileName = "";
   batteryChargeLimit = 100;
   batteryScaleToChargeLimit = false;
+  batteryPopoutStyle = "line";
+  batteryPopoutPowerStyle = "segments";
   lockBeforeSuspend = false;
   loginctlLockIntegration = true;
   fadeToLockEnabled = true;
@@ -1153,28 +1155,28 @@
       islandHomeCompactTight = true;
       islandHomeLayout = [
         {
+          enabled = true;
           id = "mangoWmLayoutManager";
-          enabled = true;
         }
         {
+          enabled = true;
           id = "weather";
-          enabled = true;
         }
         {
+          enabled = true;
           id = "clock";
-          enabled = true;
         }
         {
+          enabled = true;
           id = "privacy";
-          enabled = true;
         }
         {
+          enabled = true;
           id = "notifications";
-          enabled = true;
         }
         {
-          id = "clipboard";
           enabled = true;
+          id = "clipboard";
         }
       ];
       islandHomeVolumeDisplay = "both";
@@ -1274,6 +1276,21 @@
         {
           enabled = true;
           id = "battery";
+          showBatteryTime = true;
+          batteryStyle = "icon";
+          batteryDirection = "vertical";
+          showBatteryPowerCharging = false;
+          showBatteryPowerDischarging = false;
+          showBatteryPercentOnlyOnBattery = true;
+          batteryDevices = [
+            {
+              id = "system";
+              on = true;
+              lowOnly = false;
+            }
+          ];
+          showBatteryTimeOnlyOnBattery = true;
+          batterySeparator = "gap";
         }
         {
           enabled = true;
@@ -1337,6 +1354,7 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
+      batteryColorMode = "lowcharging";
     }
     {
       attachToScreenEdge = false;
@@ -1661,10 +1679,10 @@
         transparency = 1;
       };
       enabled = true;
+      group = null;
       id = "dw_1777310824911_teaguxvuv";
       name = "System Monitor";
       widgetType = "systemMonitor";
-      group = null;
     }
     {
       config = {
@@ -1684,21 +1702,6 @@
     }
     {
       config = {
-        cycleInterval = 30;
-        displayPreferences = [
-          {
-            model = "Unknown";
-            name = "eDP-1";
-          }
-        ];
-      };
-      enabled = true;
-      id = "dw_1794342529365_0n9lpvpa0";
-      name = "Wired (Lain)";
-      widgetType = "lainWidget";
-    }
-    {
-      config = {
         backgroundOpacity = 100;
         borderOpacity = 0;
         cookieRotation = true;
@@ -1712,7 +1715,7 @@
         filterDuplicates = true;
         lyricAlignment = "center";
         preferredPlayer = "auto";
-        showLyrics = true;
+        showLyrics = false;
         showVisualizer = true;
       };
       enabled = true;

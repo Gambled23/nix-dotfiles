@@ -23,13 +23,11 @@
       kdePackages.qtwebsockets
       kdePackages.qt6ct
       kdePackages.qtwayland
-      qt5.qtwayland
       pipewire
       pulseaudio
       pulsemeeter
       wireplumber
       sof-firmware # audio via hdmi
-      radicle-node # for gta vi pengvin launcher
 
       # Secrets
       sops

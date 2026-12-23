@@ -23,10 +23,18 @@
         "title:Nuvio,width:605,height:1200,is_floating:1,offset_x:0,offset_y:0,monitor:eDP-1"
       ];
 
-    monitor_rule = [
-      "name:eDP-1,width:1920,height:1200,refresh:60,x:0,y:0,vrr:0"
-      "name:HDMI-A-1,width:1920,height:1080,refresh:60,x:1920,y:0,vrr:0"
-    ];
+      monitor_rule = [
+        "name:eDP-1,width:1920,height:1200,refresh:60,x:0,y:0,vrr:0"
+        "name:HDMI-A-1,width:1920,height:1080,refresh:60,x:1920,y:0,vrr:0"
+      ];
+
+      tag_rule = [
+        "id:1,scroller_default_proportion:0.99"
+        "id:2,scroller_default_proportion:0.5"
+        "id:7,scroller_default_proportion:0.5"
+        "id:8,scroller_default_proportion:0.8"
+        "id:9,scroller_default_proportion:0.8"
+      ];
     };
   };
 }
