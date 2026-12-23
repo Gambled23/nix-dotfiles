@@ -1896,8 +1896,8 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797903814,
-        "narHash": "sha256-fig7E/PP8l1iQgQpK4dk7xr64oK2BPnhGuifjNik/Gc=",
+        "lastModified": 1797997799,
+        "narHash": "sha256-2XUqygd+5DsawB0J0CMiN0WsaHZ0vN/gCC39VWLj45U=",
         "path": "/home/gambled/Codes/PengVIn",
         "type": "path"
       },

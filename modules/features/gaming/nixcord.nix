@@ -12,8 +12,8 @@
       vesktop.enable = false;
 
       discord.equicord.enable = true;
-      discord.vencord.enable = false;
-      
+      # discord.vencord.enable = false;
+
       config = {
         autoUpdate = true;
         autoUpdateNotification = true;
@@ -91,11 +91,11 @@
           whosWatching.enable = true;
         };
 
-        themeLinks = [ 
+        themeLinks = [
           https://github.com/refact0r/system24/blob/main/theme/flavors/system24-vencord.theme.css
         ];
       };
-      
+
       extraConfig.plugins = {
         fakeNitro = {
           useHyperLinks = true;
