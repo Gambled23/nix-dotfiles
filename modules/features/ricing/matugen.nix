@@ -130,6 +130,10 @@
           input_path = "${config.xdg.configHome}/noctalia/templates/nvf.nix";
           output_path = [ "/etc/nixos/modules/features/ricing/shells/noctalia/_Colors/nvf.nix" ];
         };
+        nuvio = {
+          input_path = "${config.xdg.configHome}/noctalia/templates/nuvio.properties";
+          output_path = [ "${config.xdg.configHome}/nuvio/nuvio_theme_settings.properties" ];
+        };
         # spicetify-nix = {
         #   input_path = "${config.xdg.configHome}/spicetify/Themes/Comfy/color.ini";
         #   output_path = [ "/etc/nixos/modules/features/ricing/shells/noctalia/_Colors/spicetify.ini" ];

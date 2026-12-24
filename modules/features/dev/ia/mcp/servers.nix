@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.homeModules.mcpServers = { pkgs, ... }: {
+  flake.homeModules.mcpServers = { config, lib, pkgs, ... }: {
     programs.mcp = {
       enable = true;
       servers = {
@@ -73,6 +73,13 @@
             "-y"
             "@m3e/mcp"
           ];
+        };
+
+        stitch = {
+          headers = {
+            X-Goog-Api-Key = config.sops.placeholder."stitch-api-key";
+          };
+          url = "https://stitch.googleapis.com/mcp";
         };
 
         # devenv = let
@@ -173,6 +180,23 @@
         # };
       };
     };
+
+    sops.secrets."stitch-api-key".key = "stitch_api_key";
+    sops.templates."mcp/mcp.json" = {
+      path = "${config.xdg.configHome}/mcp/mcp.json";
+      mode = "0600";
+      content = builtins.toJSON {
+        mcpServers = lib.mapAttrs (
+          _: server:
+          lib.hm.mcp.transformMcpServer {
+            inherit server;
+            extraTransforms = [ lib.hm.mcp.addType ];
+            exclude = [ "serverUrl" ];
+          }
+        ) config.programs.mcp.servers;
+      };
+    };
+    xdg.configFile."mcp/mcp.json".enable = false;
 
     home.packages = with pkgs; [ 
       mcp-nixos 

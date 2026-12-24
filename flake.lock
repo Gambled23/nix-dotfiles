@@ -58,6 +58,7 @@
       "inputs": {
         "administrativo": "administrativo",
         "cng-qr": "cng-qr",
+        "crm": "crm",
         "factorio": "factorio",
         "facturacion": "facturacion",
         "financiero": "financiero",
@@ -80,11 +81,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797963555,
-        "narHash": "sha256-t/IkYb0w7Mh57Q2ZBLLt9Q0wkRcWEkr+8ZuMdyGSxoU=",
+        "lastModified": 1798129276,
+        "narHash": "sha256-1J83b2Y5NsU/p5Ijr7NKWPfaZAurS+zEeW5oKsCqz5Q=",
         "ref": "refs/heads/main",
-        "rev": "ebe3e006874de227f87aa2451e5105ad985f1f2f",
-        "revCount": 393,
+        "rev": "85bfb2ef5384dbcd628e42841a21e5f5e5a04534",
+        "revCount": 404,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/nixos.git"
       },
@@ -258,6 +259,28 @@
         "owner": "noctalia-dev",
         "repo": "community-templates",
         "type": "github"
+      }
+    },
+    "crm": {
+      "inputs": {
+        "nixpkgs": [
+          "alpha-server",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798127214,
+        "narHash": "sha256-9C8vCXd52ohBfvnTGdXZdBwzKA0Bn5J1RhnneTp6BqI=",
+        "ref": "production",
+        "rev": "4cf866f6e50fc7c2d302e222f817a92b1f1f03be",
+        "revCount": 45,
+        "type": "git",
+        "url": "ssh://git@github.com/AlphaFintechMx/CRM.git"
+      },
+      "original": {
+        "ref": "production",
+        "type": "git",
+        "url": "ssh://git@github.com/AlphaFintechMx/CRM.git"
       }
     },
     "cybersecurity-skills": {
@@ -1005,11 +1028,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797963346,
-        "narHash": "sha256-nDPogCyEGKHQqD4rUKiZEwcnsckpdqHRMCWhqwr6lfg=",
+        "lastModified": 1797972720,
+        "narHash": "sha256-6HUSHIAxbc9EsmSfKb8OKVC1/6XjFKFWeyqTyhmLnoY=",
         "ref": "production",
-        "rev": "76f3a5aa9f1321bc64d133104bd2bd8900db7bd2",
-        "revCount": 894,
+        "rev": "5d76e305bdfc4ed3739cc43bb6b31793aadc6572",
+        "revCount": 900,
         "type": "git",
         "url": "ssh://git@github.com/AlphaFintechMx/identity.git"
       },
@@ -1961,6 +1984,7 @@
         "pengvin": "pengvin",
         "skwd": "skwd",
         "sls-steam": "sls-steam_2",
+        "sops-nix": "sops-nix_2",
         "spicetify-nix": "spicetify-nix",
         "spotifast": "spotifast",
         "stylix": "stylix",
@@ -2125,6 +2149,26 @@
         "owner": "Mic92",
         "repo": "sops-nix",
         "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "type": "github"
+      }
+    },
+    "sops-nix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
         "type": "github"
       },
       "original": {

@@ -39,7 +39,7 @@ in
 
       "ALT,Tab,overcircle,next"
 
-      "SUPER,Escape,spawn,${terminal} --class btop -e btop"
+      # "SUPER,Escape,spawn,${terminal} --class btop -e btop"
 
       "SUPER,q,killclient"
       "SUPER+SHIFT,q,quit" # close mangowm
@@ -159,6 +159,7 @@ in
       "none,Print,spawn,dms ipc call screenshotPlus capture"
       "SUPER,m,spawn,dms ipc call lock lock"
       "CTRL+ALT,Delete,spawn,dms ipc call powermenu toggle"
+      "SUPER,Escape,spawn,dms ipc call processlist toggle"
 
     ];
 

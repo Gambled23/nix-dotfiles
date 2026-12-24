@@ -17,13 +17,20 @@
   # It's imported both in standalone configuration above, and in your nixos configuration
   flake.homeModules.gambledModule = { pkgs, ... }: {
     imports = [
+      inputs.sops-nix.homeManagerModules.sops
       inputs.nix-flatpak.homeManagerModules.nix-flatpak
       self.homeModules.machineCoreHome
       self.homeModules.machineDesktopHome
       (inputs.alpha-server.homeModules.devScripts)
     ];
 
+    sops.age.keyFile = "/home/gambled/.config/sops/age/keys.txt";
+    sops.defaultSopsFile = "${self}/secrets/secrets.yaml";
+
     home.packages = with pkgs; [
+      age
+      sops
+
       #* dev tools
       # bruno
       # awscli

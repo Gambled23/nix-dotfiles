@@ -1067,7 +1067,7 @@
     mediaPlayback = 2;
     numLock = 0;
     powerProfile = 0;
-    workspace = 1;
+    workspace = 3;
   };
   osdVolumeEnabled = true;
   osdMediaVolumeEnabled = true;
@@ -1112,6 +1112,7 @@
       autoHide = false;
       autoHideDelay = 250;
       barInsetPadding = (-1);
+      batteryColorMode = "lowcharging";
       borderColor = "surfaceText";
       borderEnabled = false;
       borderOpacity = 1;
@@ -1274,23 +1275,23 @@
           id = "dankKDEConnect";
         }
         {
-          enabled = true;
-          id = "battery";
-          showBatteryTime = true;
-          batteryStyle = "icon";
-          batteryDirection = "vertical";
-          showBatteryPowerCharging = false;
-          showBatteryPowerDischarging = false;
-          showBatteryPercentOnlyOnBattery = true;
           batteryDevices = [
             {
               id = "system";
-              on = true;
               lowOnly = false;
+              on = true;
             }
           ];
-          showBatteryTimeOnlyOnBattery = true;
+          batteryDirection = "vertical";
           batterySeparator = "gap";
+          batteryStyle = "icon";
+          enabled = true;
+          id = "battery";
+          showBatteryPercentOnlyOnBattery = true;
+          showBatteryPowerCharging = false;
+          showBatteryPowerDischarging = false;
+          showBatteryTime = true;
+          showBatteryTimeOnlyOnBattery = true;
         }
         {
           enabled = true;
@@ -1354,7 +1355,6 @@
       widgetPadding = 8;
       widgetStyle = "segments";
       widgetTransparency = 1;
-      batteryColorMode = "lowcharging";
     }
     {
       attachToScreenEdge = false;

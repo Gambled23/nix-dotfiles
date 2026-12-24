@@ -32,7 +32,7 @@
         "id:1,scroller_default_proportion:0.99"
         "id:2,scroller_default_proportion:0.5"
         "id:7,scroller_default_proportion:0.5"
-        "id:8,scroller_default_proportion:0.8"
+        "id:8,scroller_default_proportion:0.6"
         "id:9,scroller_default_proportion:0.8"
       ];
     };
