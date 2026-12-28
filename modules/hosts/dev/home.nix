@@ -24,9 +24,9 @@
       (inputs.alpha-server.homeModules.devScripts)
     ];
 
-    sops.age.keyFile = "/home/gambled/.config/sops/age/keys.txt";
-    sops.defaultSopsFile = "${self}/secrets/secrets.yaml";
-
+#     sops.age.keyFile = "/home/gambled/.config/sops/age/keys.txt";
+#     sops.defaultSopsFile = "${self}/secrets/secrets.yaml";
+#
     home.packages = with pkgs; [
       age
       sops

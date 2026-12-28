@@ -32,6 +32,7 @@
       # dolphin-emu
       dotnet-runtime_9
       radicle-node
+      ffmpeg
     ];
 
     systemd.packages = with pkgs; [ lact ];

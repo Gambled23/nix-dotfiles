@@ -62,7 +62,7 @@
         mcp-server-fetch = {
           command = "mcp-server-fetch";
         };
-        
+
         mcp-server-git = {
           command = "mcp-server-git";
         };
@@ -75,12 +75,12 @@
           ];
         };
 
-        stitch = {
-          headers = {
-            X-Goog-Api-Key = config.sops.placeholder."stitch-api-key";
-          };
-          url = "https://stitch.googleapis.com/mcp";
-        };
+        # stitch = {
+        #   headers = {
+        #     X-Goog-Api-Key = config.sops.placeholder."stitch-api-key";
+        #   };
+        #   url = "https://stitch.googleapis.com/mcp";
+        # };
 
         # devenv = let
         #   devenv-mcp-wrapper = pkgs.writers.writePython3Bin "devenv-mcp-wrapper" { flakeIgnore = [ "E501" ]; } ''
@@ -181,25 +181,25 @@
       };
     };
 
-    sops.secrets."stitch-api-key".key = "stitch_api_key";
-    sops.templates."mcp/mcp.json" = {
-      path = "${config.xdg.configHome}/mcp/mcp.json";
-      mode = "0600";
-      content = builtins.toJSON {
-        mcpServers = lib.mapAttrs (
-          _: server:
-          lib.hm.mcp.transformMcpServer {
-            inherit server;
-            extraTransforms = [ lib.hm.mcp.addType ];
-            exclude = [ "serverUrl" ];
-          }
-        ) config.programs.mcp.servers;
-      };
-    };
+    # sops.secrets."stitch-api-key".key = "stitch_api_key";
+    # sops.templates."mcp/mcp.json" = {
+    #   path = "${config.xdg.configHome}/mcp/mcp.json";
+    #   mode = "0600";
+    #   content = builtins.toJSON {
+    #     mcpServers = lib.mapAttrs (
+    #       _: server:
+    #       lib.hm.mcp.transformMcpServer {
+    #         inherit server;
+    #         extraTransforms = [ lib.hm.mcp.addType ];
+    #         exclude = [ "serverUrl" ];
+    #       }
+    #     ) config.programs.mcp.servers;
+    #   };
+    # };
     xdg.configFile."mcp/mcp.json".enable = false;
 
-    home.packages = with pkgs; [ 
-      mcp-nixos 
+    home.packages = with pkgs; [
+      mcp-nixos
       github-mcp-server
       mcp-server-fetch
       mcp-server-git

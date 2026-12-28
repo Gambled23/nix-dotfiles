@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.nixosModules.homeassistant = { config, pkgs, lib, ... }: let 
+  flake.nixosModules.homeassistant = { config, pkgs, lib, ... }: let
     ssh_command = "${pkgs.openssh}/bin/ssh -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=no gambled@pc-gambled ";
     pc_host = "192.168.1.25";
     pc_mac = "10:FF:E0:AB:9B:CB";
@@ -60,12 +60,12 @@
         home-assistant-custom-lovelace-modules.navbar-card
         home-assistant-custom-lovelace-modules.material-you-utilities
         (callPackage ../../../../pkgs/swipe-card/package.nix {})
-        home-assistant-custom-lovelace-modules.xiaomi-vacuum-map-card
+        # home-assistant-custom-lovelace-modules.xiaomi-vacuum-map-card
       ];
 
       config = {
         default_config = {};
-        
+
         logger = {
           default = "error";
         };
