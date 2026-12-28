@@ -15,7 +15,7 @@
           };
         };
         vim.enableLuaLoader = true;
-        
+
         vim.autocomplete = {
           enableSharedCmpSources = true;
           blink-cmp = {
@@ -23,7 +23,7 @@
             friendly-snippets.enable = true;
           };
         };
-        
+
         vim.autopairs = {
           nvim-autopairs.enable = true;
         };
@@ -78,7 +78,7 @@
 
         vim.filetree = {
           neo-tree = {
-            enable = true;                    
+            enable = true;
           };
         };
 
@@ -88,7 +88,7 @@
 
         vim.globals = {
           mapleader = " ";
-          maplocalleader = ","; 
+          maplocalleader = ",";
         };
 
         vim.keymaps = [
@@ -151,7 +151,7 @@
                   };
                 };
               };
-            }; 
+            };
             basedpyright = {
               enable = true;
               settings = {
@@ -191,7 +191,7 @@
             enable = true;
             setupOpts = {
               background_colour = "#000000";
-              timeout = 5000;
+              # timeout = 5000;
             };
           };
         };
@@ -217,7 +217,7 @@
         vim.runner = {
           run-nvim.enable = true;
         };
-        
+
         vim.searchCase = "smart";
 
         vim.session = {
@@ -230,7 +230,7 @@
           enable = true;
           languages = [ "en" ];
         };
-        
+
         vim.statusline = {
           lualine = {
             integrations.breadcrumbs.nvim-navic.enable = true;
@@ -274,7 +274,7 @@
             base0F = noctalia_colors.base0F;
           };
         };
-        
+
         vim.treesitter = {
           enable = true;
           autotagHtml = true;
