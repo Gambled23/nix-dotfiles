@@ -70,6 +70,10 @@
         nothingClock.enable = true;
         wallhavenCarousel.enable = true;
         wellbeingInsights.enable = true;
+        # applePhotos.enable = true;
+        # appleReminders.enable = true;
+        # appleWeather.enable = true;
+        # appleNotes.enable = true;
       };
     };
 

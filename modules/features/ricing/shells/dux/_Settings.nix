@@ -1687,22 +1687,6 @@
     {
       config = {
         backgroundOpacity = 100;
-        displayPreferences = [
-          {
-            model = "Unknown";
-            name = "eDP-1";
-          }
-        ];
-        shapeMode = "pill";
-      };
-      enabled = true;
-      id = "dw_1793997996242_b56m8ul6w";
-      name = "Material Weather";
-      widgetType = "materialWeather";
-    }
-    {
-      config = {
-        backgroundOpacity = 100;
         borderOpacity = 0;
         cookieRotation = true;
         displayPreferences = [
@@ -1795,6 +1779,67 @@
       id = "dw_1797877022760_q6tbt2a1r";
       name = "Nothing Clock";
       widgetType = "nothingClock";
+    }
+    {
+      id = "dw_1798586010931_jyvpzkscu";
+      widgetType = "appleNotes";
+      name = "Apple Notes";
+      enabled = true;
+      config.displayPreferences = [
+        {
+          name = "eDP-1";
+          model = "Unknown";
+          modelIndex = 0;
+        }
+      ];
+    }
+    {
+      id = "dw_1798586022153_6k851dyg2";
+      widgetType = "appleWeather";
+      name = "Apple Weather";
+      enabled = true;
+      config = {
+        displayPreferences = [
+          {
+            name = "eDP-1";
+            model = "Unknown";
+            modelIndex = 0;
+          }
+        ];
+        cardStyle = "frosted-dark";
+        layout = "auto";
+        showLocationArrow = true;
+      };
+    }
+    {
+      id = "dw_1798586030779_nc3w71tia";
+      widgetType = "applePhotos";
+      name = "Apple Photos";
+      enabled = true;
+      config = {
+        displayPreferences = [
+          {
+            name = "eDP-1";
+            model = "Unknown";
+            modelIndex = 0;
+          }
+        ];
+        showCaption = false;
+        shuffle = true;
+      };
+    }
+    {
+      id = "dw_1798586042213_vvte6f02o";
+      widgetType = "appleReminders";
+      name = "Apple Reminders";
+      enabled = true;
+      config.displayPreferences = [
+        {
+          name = "eDP-1";
+          model = "Unknown";
+          modelIndex = 0;
+        }
+      ];
     }
   ];
   desktopWidgetGroups = [
