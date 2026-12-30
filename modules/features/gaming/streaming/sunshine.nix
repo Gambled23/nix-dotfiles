@@ -8,6 +8,9 @@
       settings = {
         sunshine_name = "el sunchine";
         csrf_allowed_origins = "https://pc-gambled:47990";
+        # mango (wlroots) has no portal with RemoteDesktop, so portalgrab fails.
+        # Use wlroots screencopy directly. ("kms" also works thanks to capSysAdmin.)
+        capture = "wlr";
       };
       applications = {
         env = {
